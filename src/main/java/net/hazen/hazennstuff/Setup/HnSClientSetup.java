@@ -10,6 +10,7 @@ import net.hazen.hazennstuff.Entity.Spells.Blood.ViolentRegurgitation.FleshChunk
 import net.hazen.hazennstuff.Entity.Spells.Blood.ViolentRegurgitation.FleshPiece.FleshPieceRenderer;
 import net.hazen.hazennstuff.Entity.Spells.Cosmic.Evercomet.EvercometRenderer;
 import net.hazen.hazennstuff.Entity.Spells.Cosmic.CosmicBolt.CosmicBoltRenderer;
+import net.hazen.hazennstuff.Entity.Spells.Cosmic.NebularSeekers.NebularSeekerRenderer;
 import net.hazen.hazennstuff.Entity.Spells.Ender.EndraconicMeteor.EndraconicBreath.EndraconicBreathRenderer;
 import net.hazen.hazennstuff.Entity.Spells.Ender.EndraconicMeteor.EndraconicMeteorRenderer;
 import net.hazen.hazennstuff.Entity.Spells.Fire.ScorchingSlash.ScorchingBladeRenderer;
@@ -127,6 +128,7 @@ public class HnSClientSetup {
         event.registerEntityRenderer(HnSEntityRegistry.FLESH_MOUND.get(), FleshMoundRenderer::new);
         event.registerEntityRenderer(HnSEntityRegistry.BONE_BOLT.get(), BoneBoltRenderer::new);
         event.registerEntityRenderer(HnSEntityRegistry.SOUL_FLAME_BOLT.get(), SoulflameBoltRenderer::new);
+        event.registerEntityRenderer(HnSEntityRegistry.NEBULAR_SEEKER.get(), NebularSeekerRenderer::new);
 
 
         /*

@@ -32,8 +32,8 @@ import net.minecraft.world.level.levelgen.Heightmap.Types;
 import net.neoforged.neoforge.event.EventHooks;
 
 public class VoidWandererPatrolSpawner implements CustomSpawner {
-    private static final int DELAY_FIXED = 9600;
-    private static final int DELAY_VARIABLE = 3600;
+    private static final int DELAY_FIXED = 3600;
+    private static final int DELAY_VARIABLE = 1200;
     private int tickDelay;
 
     public VoidWandererPatrolSpawner() {

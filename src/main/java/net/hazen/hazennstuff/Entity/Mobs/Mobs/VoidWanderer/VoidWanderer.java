@@ -1,8 +1,9 @@
 package net.hazen.hazennstuff.Entity.Mobs.Mobs.VoidWanderer;
 
 import io.redspace.ironsspellbooks.api.registry.AttributeRegistry;
+import io.redspace.ironsspellbooks.api.registry.SpellRegistry;
+import io.redspace.ironsspellbooks.api.spells.AbstractSpell;
 import io.redspace.ironsspellbooks.api.spells.CastType;
-import io.redspace.ironsspellbooks.api.spells.SpellData;
 import io.redspace.ironsspellbooks.api.util.Utils;
 import io.redspace.ironsspellbooks.entity.mobs.IAnimatedAttacker;
 import io.redspace.ironsspellbooks.entity.mobs.abstract_spell_casting_mob.AbstractSpellCastingMob;
@@ -14,19 +15,19 @@ import io.redspace.ironsspellbooks.api.magic.MagicData;
 
 import io.redspace.ironsspellbooks.registries.SoundRegistry;
 import net.acetheeldritchking.aces_spell_utils.registries.ASAttributeRegistry;
-import net.hazen.hazennstuff.Datagen.HnSTags;
-import net.hazen.hazennstuff.HazenNStuff;
 import net.hazen.hazennstuff.Registries.HnSEntityRegistry;
 import net.hazen.hazennstuff.Spells.HnSSpellRegistries;
 import net.hazen.hazentouvelib.Datagen.HLTags;
 import net.minecraft.core.BlockPos;
 import net.minecraft.sounds.SoundEvent;
+import net.minecraft.util.Mth;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.DifficultyInstance;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.entity.*;
 import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
+import net.minecraft.world.entity.ai.control.FlyingMoveControl;
 import net.minecraft.world.entity.ai.control.LookControl;
 import net.minecraft.world.entity.ai.control.MoveControl;
 import net.minecraft.world.entity.ai.goal.*;
@@ -52,14 +53,31 @@ import javax.annotation.Nullable;
 public class VoidWanderer extends AbstractSpellCastingMob implements Enemy, IAnimatedAttacker {
     private final AnimatableInstanceCache cache;
     RawAnimation animationToPlay = null;
-    private SpellData castingSpell;
+    private boolean continuousCastAnimation = false;
 
     private final AnimationController<VoidWanderer> attackAnimationController;
-    private final AnimationController<VoidWanderer> instantCastAnimationController;
-    private final AnimationController<VoidWanderer> contCastAnimationController;
     private final AnimationController<VoidWanderer> idleAnimationController; // plays "idle" (body)
     private final AnimationController<VoidWanderer> headAnimationController; // plays "idle_head"
 
+    public enum CombatPhase {
+        CAST, MELEE
+    }
+    private CombatPhase phase = CombatPhase.MELEE;
+    private int phaseTicks = 0;
+    private boolean hadTarget = false;
+    private boolean meleeBusy = false;
+
+    private static final int MELEE_PHASE_TICKS = 160;
+    private static final int MIN_PHASE_TICKS = 40;
+    private static final int CAST_PHASE_TICKS = 200;
+
+    private static final double CLOSE = 4.0;
+    private static final double FAR = 14.0;
+
+    private final MoveControl groundMoveControl;
+    private final MoveControl flyingMoveControl;
+
+    private int castsThisPhase = 0;
     private int nextHeightOffsetChangeTick;
     private float allowedHeightOffset = 0.25F;
 
@@ -75,14 +93,22 @@ public class VoidWanderer extends AbstractSpellCastingMob implements Enemy, IAni
 
         // make attack controller check more often so animations start quickly
         this.attackAnimationController = new AnimationController<>(this, "attack_controller", 5, this::attackPredicate);
-        this.instantCastAnimationController = new AnimationController<>(this, "instant_cast_controller", 5, this::instantCastPredicate);
-        this.contCastAnimationController = new AnimationController<>(this, "continuous_cast_controller", 5, this::continuousCastPredicate);
         this.idleAnimationController = new AnimationController<>(this, "idle_controller", 2, this::idlePredicate);
         this.headAnimationController = new AnimationController<>(this, "head_controller", 2, this::headPredicate);
 
         this.xpReward = 0;
         this.lookControl = this.createLookControl();
-        this.moveControl = this.createMoveControl();
+        this.groundMoveControl = this.createMoveControl();
+        this.flyingMoveControl = new FlyingMoveControl(this, 20, true) {
+            @Override
+            public void tick() {
+                super.tick();
+                if (VoidWanderer.this.isCastPhase()) {
+                    VoidWanderer.this.faceTarget();
+                }
+            }
+        };
+        this.moveControl = this.groundMoveControl;
         this.noCulling = true;
 
         xpReward = 50;
@@ -121,47 +147,37 @@ public class VoidWanderer extends AbstractSpellCastingMob implements Enemy, IAni
     @Override
     public void registerGoals() {
         this.goalSelector.addGoal(0, new FloatGoal(this));
-        this.goalSelector.addGoal(2, new SpellBarrageGoal(this,
-                //HnSSpellRegistries.EVERCOMET_BARRAGE.get(), 3, 5, 250, 350, 1)
-                HnSSpellRegistries.COSMIC_BOLT.get(), 3, 5, 250, 350, 1)
-        );
-        this.goalSelector.addGoal(3, new VoidWandererAttackGoal(
-                this,
-                1.0F,
-                10,
-                30)
+
+        this.goalSelector.addGoal(3, new VoidWandererCastGoal(this, 1.0, 40, 80)
+                .setPreferredHeight(4.0F)
+                .setCombatRanges(3.0F, 9.0F, 20.0F)
                 .setSpells(
                         List.of(
                                 HnSSpellRegistries.COSMIC_BOLT.get(),
                                 HnSSpellRegistries.COSMIC_BOLT.get()
                         ),
-                        List.of(
+                        List.of(),
+                        List.of(),
+                        List.of()
+                ));
 
-                        ),
-                        List.of(
+        // Melee
+        this.goalSelector.addGoal(3, new VoidWandererAttackGoal(this, 1.0F, 10, 30));
 
-                        ),
-                        List.of(
-
-                        )
-                )
-                .setDrinksPotions()
-        );
-        this.goalSelector.addGoal(6, new MoveTowardsRestrictionGoal(this, (double) 1.0F));
+        this.goalSelector.addGoal(5, new PatrolNearLocationGoal(this, 30, .75f));
+        this.goalSelector.addGoal(6, new MoveTowardsRestrictionGoal(this, 1.0D));
         this.goalSelector.addGoal(8, new RandomLookAroundGoal(this));
         this.goalSelector.addGoal(8, new WaterAvoidingRandomStrollGoal(this, 0.9D));
         this.goalSelector.addGoal(9, new LookAtPlayerGoal(this, Player.class, 3.0F, 1.0F));
         this.goalSelector.addGoal(10, new LookAtPlayerGoal(this, Mob.class, 8.0F));
-
-        this.targetSelector.addGoal(1, (new HurtByTargetGoal(this, new Class[0])).setAlertOthers(new Class[0]));
-        this.targetSelector.addGoal(2, new NearestAttackableTargetGoal(this, Player.class, true));
-        this.goalSelector.addGoal(5, new PatrolNearLocationGoal(this, 30, .75f));
         this.goalSelector.addGoal(11, new LookAtPlayerGoal(this, Player.class, 8.0F));
-        this.targetSelector.addGoal(3, new NearestAttackableTargetGoal<>(this, Mob.class, true, (entity) -> !entity.getType().is(HLTags.ASTRAL_CONSTRUCT)));
-        this.targetSelector.addGoal(3,
-                new NearestAttackableTargetGoal<>(this, Mob.class, true,
-                        entity -> entity.getType().is(HLTags.SPAWNS_OF_ENDER)
-                ));
+
+        this.targetSelector.addGoal(1, new HurtByTargetGoal(this).setAlertOthers());
+        this.targetSelector.addGoal(2, new NearestAttackableTargetGoal<>(this, Player.class, true));
+        this.targetSelector.addGoal(3, new NearestAttackableTargetGoal<>(this, Mob.class, true,
+                e -> !e.getType().is(HLTags.ASTRAL_CONSTRUCT)));
+        this.targetSelector.addGoal(3, new NearestAttackableTargetGoal<>(this, Mob.class, true,
+                e -> e.getType().is(HLTags.SPAWNS_OF_ENDER)));
     }
 
     public static enum AttackType {
@@ -193,6 +209,7 @@ public class VoidWanderer extends AbstractSpellCastingMob implements Enemy, IAni
                 .add(Attributes.FOLLOW_RANGE, 48.0)
                 .add(Attributes.MOVEMENT_SPEED, .3)
                 .add(Attributes.ENTITY_INTERACTION_RANGE, 6.0)
+                .add(Attributes.FLYING_SPEED, 0.6)
                 ;
     }
 
@@ -227,16 +244,20 @@ public class VoidWanderer extends AbstractSpellCastingMob implements Enemy, IAni
     }
 
     protected void customServerAiStep() {
+        updateCombatPhase();
+
         --this.nextHeightOffsetChangeTick;
         if (this.nextHeightOffsetChangeTick <= 0) {
             this.nextHeightOffsetChangeTick = 100;
-            this.allowedHeightOffset = (float) this.random.triangle((double) 0.5F, 6.891);
+            this.allowedHeightOffset = (float) this.random.triangle(0.5F, 6.891);
         }
 
         LivingEntity livingentity = this.getTarget();
-        if (livingentity != null && livingentity.getEyeY() > this.getEyeY() + (double) this.allowedHeightOffset && this.canAttack(livingentity)) {
+        if (isMeleePhase() && livingentity != null
+                && livingentity.getEyeY() > this.getEyeY() + this.allowedHeightOffset
+                && this.canAttack(livingentity)) {
             Vec3 vec3 = this.getDeltaMovement();
-            this.setDeltaMovement(this.getDeltaMovement().add((double) 0.0F, ((double) 0.3F - vec3.y) * (double) 0.3F, (double) 0.0F));
+            this.setDeltaMovement(vec3.add(0.0, (0.3 - vec3.y) * 0.3, 0.0));
             this.hasImpulse = true;
         }
 
@@ -247,75 +268,63 @@ public class VoidWanderer extends AbstractSpellCastingMob implements Enemy, IAni
 
     @Override
     public void registerControllers(AnimatableManager.ControllerRegistrar controllers) {
-        super.registerControllers(controllers);
-        controllers.add(instantCastAnimationController);
-        controllers.add(contCastAnimationController);
-        controllers.add(attackAnimationController);
         controllers.add(idleAnimationController);
         controllers.add(headAnimationController);
+        controllers.add(attackAnimationController);
     }
 
-    private PlayState continuousCastPredicate(AnimationState<VoidWanderer> event) {
-        AnimationController<VoidWanderer> controller = event.getController();
+    @Override
+    public void initiateCastSpell(AbstractSpell spell, int spellLevel) {
 
-        // read the current casting spell from MagicData so predicates see actual active spell
-        SpellData casting = MagicData.getPlayerMagicData(this).getCastingSpell();
-        if (this.isCasting() && (casting == null || casting.getSpell().getCastType() == CastType.CONTINUOUS)) {
-            if (controller.getAnimationState() == State.STOPPED) {
-                controller.forceAnimationReset();
-                controller.setAnimation(RawAnimation.begin().then("continous_cast", Animation.LoopType.LOOP));
-            }
-            return PlayState.CONTINUE;
+        if (spell.getCastType() == CastType.INSTANT) {
+            serverTriggerAnimation("instant_cast");
+        } else if (spell.getCastType() == CastType.CONTINUOUS) {
+            serverTriggerAnimation("continuous_cast");
         }
 
-        return PlayState.STOP;
+        super.initiateCastSpell(spell, spellLevel);
     }
 
-    private PlayState instantCastPredicate(AnimationState<VoidWanderer> event) {
+    @Override
+    public void castComplete() {
+        super.castComplete();
+        if (isCastPhase()) castsThisPhase++;
+    }
+
+    @Override
+    public void playAnimation(String animationId) {
+        this.continuousCastAnimation = animationId.equals("continuous_cast");
+
+        if (this.continuousCastAnimation) {
+            this.animationToPlay = RawAnimation.begin()
+                    .then("continuous_cast", Animation.LoopType.LOOP);
+        } else {
+            this.animationToPlay = RawAnimation.begin().thenPlay(animationId);
+        }
+    }
+
+    private PlayState attackPredicate(AnimationState<VoidWanderer> event) {
         AnimationController<VoidWanderer> controller = event.getController();
 
-        // read the current casting spell from MagicData so instant casts are detected reliably
-        SpellData casting = MagicData.getPlayerMagicData(this).getCastingSpell();
-        if (this.isCasting() && casting != null && casting.getSpell().getCastType() == CastType.INSTANT) {
-            if (controller.getAnimationState() == State.STOPPED) {
-                controller.forceAnimationReset();
-                controller.setAnimation(RawAnimation.begin().thenPlay("instant_cast"));
-            }
-            return PlayState.CONTINUE;
-        }
-
-        return PlayState.STOP;
-    }
-
-    private PlayState attackPredicate(AnimationState<VoidWanderer> event)
-    {
-        var controller = event.getController();
-
-        if (this.animationToPlay != null)
-        {
+        if (this.animationToPlay != null) {
             controller.forceAnimationReset();
-            controller.setAnimation(animationToPlay);
-            animationToPlay = null;
+            controller.setAnimation(this.animationToPlay);
+            this.animationToPlay = null;
             return PlayState.CONTINUE;
         }
 
-        if (controller.getAnimationState() != State.STOPPED) {
-            return PlayState.CONTINUE;
-        }
-
-        return PlayState.STOP;
-    }
-
-    // Idle (body) controller — plays "idle" when no special controllers are active
-    private PlayState idlePredicate(AnimationState<VoidWanderer> event) {
-        var controller = event.getController();
-
-        // If a special controller is playing, don't run body idle (prevents idle overriding other animations)
-        if (this.attackAnimationController.getAnimationState() != State.STOPPED ||
-                this.instantCastAnimationController.getAnimationState() != State.STOPPED ||
-                this.contCastAnimationController.getAnimationState() != State.STOPPED) {
+        if (this.continuousCastAnimation && !this.isCasting()) {
+            this.continuousCastAnimation = false;
             return PlayState.STOP;
         }
+
+        return controller.getAnimationState() != State.STOPPED
+                ? PlayState.CONTINUE
+                : PlayState.STOP;
+    }
+
+    private PlayState idlePredicate(AnimationState<VoidWanderer> event) {
+        var controller = event.getController();
 
         if (controller.getAnimationState() == State.STOPPED) {
             controller.forceAnimationReset();
@@ -325,15 +334,8 @@ public class VoidWanderer extends AbstractSpellCastingMob implements Enemy, IAni
         return PlayState.CONTINUE;
     }
 
-    // Head idle controller — plays "idle_head" when no higher-priority controllers are active
     private PlayState headPredicate(AnimationState<VoidWanderer> event) {
         var controller = event.getController();
-
-        if (this.attackAnimationController.getAnimationState() != State.STOPPED ||
-                this.instantCastAnimationController.getAnimationState() != State.STOPPED ||
-                this.contCastAnimationController.getAnimationState() != State.STOPPED) {
-            return PlayState.STOP;
-        }
 
         if (controller.getAnimationState() == State.STOPPED) {
             controller.forceAnimationReset();
@@ -343,24 +345,87 @@ public class VoidWanderer extends AbstractSpellCastingMob implements Enemy, IAni
         return PlayState.CONTINUE;
     }
 
-    public void playAnimation(String animationId) {
-        try {
-            AttackType attackType = AttackType.valueOf(animationId);
-            this.animationToPlay = RawAnimation.begin().thenPlay(attackType.data.animationId);
-        } catch (Exception var3) {
-            HazenNStuff.LOGGER.error("Entity {} Failed to play animation: {}", this, animationId);
+    public boolean isMeleePhase() {
+        return phase == CombatPhase.MELEE;
+    }
+    public boolean isCastPhase() {
+        return phase == CombatPhase.CAST;
+    }
+    public void setMeleeBusy(boolean busy) {
+        this.meleeBusy = busy;
+    }
+
+    private void setPhase(CombatPhase newPhase) {
+        this.phase = newPhase;
+        this.phaseTicks = 0;
+        this.castsThisPhase = 0;
+        if (newPhase == CombatPhase.CAST) {
+            this.moveControl = this.flyingMoveControl;
+            this.setNoGravity(true);
+        } else {
+            this.moveControl = this.groundMoveControl;
+            this.setNoGravity(false);
         }
+        this.getNavigation().stop();
+    }
+
+    private void updateCombatPhase() {
+        LivingEntity target = this.getTarget();
+        if (target == null || !target.isAlive()) {
+            hadTarget = false;
+            if (this.phase == CombatPhase.CAST) setPhase(CombatPhase.MELEE);
+            return;
+        }
+
+        double dist = Math.sqrt(this.distanceToSqr(target));
+
+        if (!hadTarget) {
+            hadTarget = true;
+            setPhase(dist > CLOSE * 2 ? CombatPhase.CAST : CombatPhase.MELEE);
+            return;
+        }
+
+        if (this.isCasting() || this.meleeBusy) return;
+
+        phaseTicks++;
+        boolean dwellComplete = phaseTicks >= MIN_PHASE_TICKS;
+
+        if (this.phase == CombatPhase.CAST) {
+            if (dwellComplete && dist < CLOSE) setPhase(CombatPhase.MELEE);
+            else if (phaseTicks >= CAST_PHASE_TICKS && castsThisPhase >= 2) setPhase(CombatPhase.MELEE);
+            else if (phaseTicks >= CAST_PHASE_TICKS * 3) setPhase(CombatPhase.MELEE);
+        } else {
+            if (dwellComplete && dist > FAR) setPhase(CombatPhase.CAST);
+            else if (phaseTicks >= MELEE_PHASE_TICKS) setPhase(CombatPhase.CAST);
+        }
+    }
+
+    private void faceTarget() {
+        LivingEntity target = this.getTarget();
+        if (target == null || !target.isAlive()) {
+            return;
+        }
+
+        Vec3 look = target.getEyePosition().subtract(this.getEyePosition());
+        float targetYaw = (float) (Mth.atan2(look.z, look.x) * Mth.RAD_TO_DEG) - 90.0F;
+        float targetPitch = (float) (-Mth.atan2(look.y, look.horizontalDistance()) * Mth.RAD_TO_DEG);
+        float yaw = Mth.approachDegrees(this.getYRot(), targetYaw, 30.0F);
+        float pitch = Mth.approachDegrees(this.getXRot(), targetPitch, 30.0F);
+        this.setYRot(yaw);
+        this.setYHeadRot(yaw);
+        this.setYBodyRot(yaw);
+        this.setXRot(pitch);
+    }
+
+    @Override
+    public boolean causeFallDamage(float distance, float multiplier, DamageSource source) {
+        return false; // it floats down from cast phase
     }
 
     public boolean isAnimating() {
         return attackAnimationController.getAnimationState() != State.STOPPED
-                || instantCastAnimationController.getAnimationState() != State.STOPPED
-                || contCastAnimationController.getAnimationState() != State.STOPPED
-                || idleAnimationController.getAnimationState() != State.STOPPED
-                || headAnimationController.getAnimationState() != State.STOPPED
                 || super.isAnimating();
     }
-
     public AnimatableInstanceCache getAnimatableInstanceCache() {
         return this.cache;
     }

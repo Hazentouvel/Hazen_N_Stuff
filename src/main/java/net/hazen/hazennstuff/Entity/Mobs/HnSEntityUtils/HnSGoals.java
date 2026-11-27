@@ -4,6 +4,7 @@ import io.redspace.ironsspellbooks.api.magic.MagicData;
 import io.redspace.ironsspellbooks.api.spells.SpellData;
 import io.redspace.ironsspellbooks.entity.mobs.abstract_spell_casting_mob.AbstractSpellCastingMob;
 import io.redspace.ironsspellbooks.entity.mobs.goals.WizardAttackGoal;
+import net.hazen.hazennstuff.Entity.Mobs.Mobs.VoidWanderer.VoidWanderer;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Mob;
 import net.minecraft.world.phys.AABB;
@@ -96,6 +97,11 @@ public class HnSGoals {
         }
 
         protected void doMovement(double distanceSquared) {
+            if (this.mob instanceof VoidWanderer wanderer && !wanderer.isCastPhase()) {
+                this.mob.getNavigation().stop();
+                return;
+            }
+
             if (this.target != null && !this.target.isDeadOrDying()) {
                 this.mob.getLookControl().setLookAt(this.target, 30.0F, 30.0F);
                 double distance = Math.sqrt(distanceSquared);
@@ -171,31 +177,20 @@ public class HnSGoals {
             double nearestThreatDistSqr = this.getNearestThreatDistSqr();
             boolean threatsAreClose = nearestThreatDistSqr < (double) (this.optimalRange * this.optimalRange);
             boolean threatsAreDangerous = nearestThreatDistSqr < (double) (this.minSafeRange * this.minSafeRange);
+
             if (threatsAreDangerous) {
-                if (this.spellCastingMob.isCasting()) {
+                if (this.spellCastingMob.isCasting()) this.spellCastingMob.cancelCast();
+                this.spellAttackDelay = 10;
+                return;
+            }
+
+            if (threatsAreClose && this.spellCastingMob.isCasting()) {
+                SpellData spellData = MagicData.getPlayerMagicData(this.mob).getCastingSpell();
+                if (spellData != null && spellData.getSpell().getCastTime(spellData.getLevel()) > 30) {
                     this.spellCastingMob.cancelCast();
                 }
-
-                this.spellAttackDelay = 10;
-            } else if (threatsAreClose) {
-                if (this.spellCastingMob.isCasting()) {
-                    SpellData spellData = MagicData.getPlayerMagicData(this.mob).getCastingSpell();
-                    if (spellData != null && spellData.getSpell().getCastTime(spellData.getLevel()) > 30) {
-                        this.spellCastingMob.cancelCast();
-                    }
-
-                    if (this.target != null && this.target.isDeadOrDying()) {
-                        this.spellCastingMob.cancelCast();
-                    }
-                }
-
-                if (this.spellAttackDelay <= 1) {
-                    this.spellAttackDelay = 5;
-                }
-
-            } else {
-                super.handleAttackLogic(distanceSquared);
             }
+            super.handleAttackLogic(distanceSquared);
         }
 
         protected int getDefenseWeight() {

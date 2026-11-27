@@ -7,6 +7,7 @@ import net.hazen.hazennstuff.Spells.Schools.Blood.ViolentRegurgitationSpell;
 import net.hazen.hazennstuff.Spells.Schools.Cosmic.CosmicBoltSpell;
 import net.hazen.hazennstuff.Spells.Schools.Cosmic.EvercometBarrageSpell;
 import net.hazen.hazennstuff.Spells.Schools.Cosmic.MoonkissedSpell;
+import net.hazen.hazennstuff.Spells.Schools.Cosmic.NebularSeekersSpell;
 import net.hazen.hazennstuff.Spells.Schools.Eldritch.SoulSeekersSpell;
 import net.hazen.hazennstuff.Spells.Schools.Ender.EndraconicMeteorSpell;
 import net.hazen.hazennstuff.Spells.Schools.Evocation.ParrySpell;
@@ -63,32 +64,32 @@ public class HnSSpellRegistries {
      *** Fire
      */
 
-    //Soul Flame Bolt
+    // Soul Flame Bolt
     public static final Supplier<AbstractSpell> SOUL_FLAMING_STRIKE = registerSpell(new SoulFlamingStrikeSpell());
 
-    //Soul Flame Bolt
+    // Soul Flame Bolt
     public static final Supplier<AbstractSpell> SOUL_FLAME_BOLT = registerSpell(new SoulflameBoltSpell());
 
-    //Cinderous Step
+    // Cinderous Step
     public static final Supplier<AbstractSpell> CINDEROUS_STEP = registerSpell(new CinderousStepSpell());
 
-    //Scorching Slash
+    // Scorching Slash
     public static final Supplier<AbstractSpell> SCORCHING_SLASH = registerSpell(new ScorchingSlashSpell());
 
-    //Fiery Dagger
+    // Fiery Dagger
     public static final Supplier<AbstractSpell> FIERY_DAGGER = registerSpell(new FieryDaggerSpell());
 
-    //Reign of Tyros
+    // Reign of Tyros
     public static final Supplier<AbstractSpell> REIGN_OF_TYROS = registerSpell(new ReignOfTyrosSpell());
 
     /*
     *** Ice
      */
 
-    //Ice Arrow
+    // Ice Arrow
     public static final Supplier<AbstractSpell> ICE_ARROW = registerSpell(new IceArrowSpell());
 
-    //Crystal Volley
+    // Crystal Volley
     public static final Supplier<AbstractSpell> HAILSTORM = registerSpell(new HailstormSpell());
 
     /*
@@ -112,16 +113,16 @@ public class HnSSpellRegistries {
     *** Nature
      */
 
-    //Thorn Chakram
+    // Thorn Chakram
     public static final Supplier<AbstractSpell> THORN_CHAKRAM = registerSpell(new ThornChakramSpell());
 
-    //Counter Spell Spider Lily
+    // Counter Spell Spider Lily
     public static final Supplier<AbstractSpell> COUNTERSPELL_SPIDER_LILY = registerSpell(new CounterspellSpiderLilySpell());
 
-    //Shard Sword
+    // Shard Sword
     public static final Supplier<AbstractSpell> SHARD_SWORD = registerSpell(new ShardSwordSpell());
 
-    //Death Sentence
+    //  Sentence
     public static final Supplier<AbstractSpell> DEATH_SENTENCE = registerSpell(new DeathSentenceSpell());
 
 
@@ -129,10 +130,10 @@ public class HnSSpellRegistries {
     *** Evocation
      */
 
-    //Spectral Axe
+    // Spectral Axe
     public static final Supplier<AbstractSpell> SPECTRAL_AXE = registerSpell(new SpectralAxeSpell());
 
-    //Parry
+    // Parry
     public static final Supplier<AbstractSpell> PARRY = registerSpell(new ParrySpell());
 
     /*
@@ -153,13 +154,13 @@ public class HnSSpellRegistries {
      */
 
 
-    //Umbrashift Barrage
+    // Umbrashift Barrage
     public static final Supplier<AbstractSpell> UMBRASHIFT_BARRAGE = registerSpell(new UmbrashiftBarrageSpell());
 
-    //Umbrashift Barrage
+    // Shadow Reaver
     public static final Supplier<AbstractSpell> SHADOW_REAVER = registerSpell(new ShadowReaverSpell());
 
-    //Arcane Cards
+    // Arcane Cards
     public static final Supplier<AbstractSpell> ARCANE_CARDS = registerSpell(new ArcaneCardsSpell());
 
 
@@ -183,6 +184,9 @@ public class HnSSpellRegistries {
 
     // Moonkissed
     public static final Supplier<AbstractSpell> MOONKISSED = registerSpell(new MoonkissedSpell());
+
+    // Nebular Seekers
+    public static final Supplier<AbstractSpell> NEBULAR_SEEKERS = registerSpell(new NebularSeekersSpell());
 
     /*
     *** Hydro

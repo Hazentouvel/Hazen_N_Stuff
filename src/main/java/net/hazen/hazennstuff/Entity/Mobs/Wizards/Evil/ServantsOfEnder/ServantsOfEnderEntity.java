@@ -20,6 +20,7 @@ import net.minecraft.world.entity.ai.goal.*;
 import net.minecraft.world.entity.ai.goal.target.HurtByTargetGoal;
 import net.minecraft.world.entity.ai.goal.target.NearestAttackableTargetGoal;
 import net.minecraft.world.entity.ai.goal.target.ResetUniversalAngerTargetGoal;
+import net.minecraft.world.entity.monster.Endermite;
 import net.minecraft.world.entity.monster.Enemy;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
@@ -69,11 +70,18 @@ public class ServantsOfEnderEntity extends AbstractSpellCastingEnderman implemen
 
         this.targetSelector.addGoal(1, new EndermanLookForPlayerGoal(this, this::isAngryAt));
         this.targetSelector.addGoal(2, new HurtByTargetGoal(this, new Class[0]));
-        this.targetSelector.addGoal(3, new NearestAttackableTargetGoal<>(this, AbstractSpellCastingEnderman.class, true, false));
-        this.targetSelector.addGoal(3, new NearestAttackableTargetGoal<>(this, Mob.class, true, (entity) -> !entity.getType().is(HLTags.SPAWNS_OF_ENDER)));
         this.targetSelector.addGoal(3,
                 new NearestAttackableTargetGoal<>(this, Mob.class, true,
-                        entity -> entity.getType().is(HLTags.ASTRAL_CONSTRUCT)
+                        entity -> {
+                            if (entity.getType().is(HLTags.SPAWNS_OF_ENDER)) return false;
+
+                            if (entity instanceof Endermite
+                                    || entity.getType().is(HLTags.ASTRAL_CONSTRUCT)) return true;
+
+                            return entity instanceof Mob mob
+                                    && mob.getTarget() != null
+                                    && mob.getTarget().getType().is(HLTags.SPAWNS_OF_ENDER);
+                        }
                 ));
         this.targetSelector.addGoal(4, new ResetUniversalAngerTargetGoal<>(this, false));
     }

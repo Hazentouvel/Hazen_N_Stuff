@@ -23,6 +23,7 @@ import net.hazen.hazennstuff.Entity.Spells.Blood.ViolentRegurgitation.FleshPiece
 import net.hazen.hazennstuff.Entity.Spells.Cosmic.CosmicBolt.CosmicBolt;
 import net.hazen.hazennstuff.Entity.Spells.Cosmic.Evercomet.Evercomet;
 import net.hazen.hazennstuff.Entity.Projectiles.LifestealKnife.VampireKnife;
+import net.hazen.hazennstuff.Entity.Spells.Cosmic.NebularSeekers.NebularSeeker;
 import net.hazen.hazennstuff.Entity.Spells.Eldritch.SoulSeeker.SoulSeeker;
 import net.hazen.hazennstuff.Entity.Spells.Ender.EndraconicMeteor.EndraconicBreath.EndraconicBreath;
 import net.hazen.hazennstuff.Entity.Spells.Ender.EndraconicMeteor.EndraconicMeteor;
@@ -344,6 +345,13 @@ public class HnSEntityRegistry {
                     .sized(.5f, .5f)
                     .clientTrackingRange(64)
                     .build(ResourceLocation.fromNamespaceAndPath(HazenNStuff.MOD_ID, "soul_flame_bolt").toString()));
+
+    // Nebular Seeker
+    public static final DeferredHolder<EntityType<?>, EntityType<NebularSeeker>> NEBULAR_SEEKER =
+            ENTITIES.register("nebular_seeker", () -> EntityType.Builder.<NebularSeeker>of(NebularSeeker::new, MobCategory.MISC)
+                    .sized(1f, 1f)
+                    .clientTrackingRange(64)
+                    .build(ResourceLocation.fromNamespaceAndPath(HazenNStuff.MOD_ID, "nebular_seeker").toString()));
 
 
 

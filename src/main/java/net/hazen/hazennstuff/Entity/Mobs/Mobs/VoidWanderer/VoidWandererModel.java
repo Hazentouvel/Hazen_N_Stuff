@@ -9,10 +9,13 @@ import net.minecraft.world.phys.Vec3;
 import org.joml.Vector2f;
 import software.bernie.geckolib.animation.AnimationState;
 import software.bernie.geckolib.cache.object.GeoBone;
+import software.bernie.geckolib.constant.DataTickets;
 import software.bernie.geckolib.model.GeoModel;
 
 public class VoidWandererModel extends GeoModel<VoidWanderer> {
+    private long lastRenderedInstance = -1;
     protected TransformStack transformStack = new TransformStack();
+
 
     @Override
     public ResourceLocation getTextureResource(VoidWanderer mob) {
@@ -29,15 +32,43 @@ public class VoidWandererModel extends GeoModel<VoidWanderer> {
         return ResourceLocation.fromNamespaceAndPath(HazenNStuff.MOD_ID, "animations/entities/mobs/void_wanderer.animation.json");
     }
 
+    @Override
+    public void handleAnimations(VoidWanderer entity, long instanceId, AnimationState<VoidWanderer> animationState, float partialTick) {
+        var manager = entity.getAnimatableInstanceCache().getManagerForId(instanceId);
+        Double currentTick = animationState.getData(DataTickets.TICK);
+
+        double currentFrameTime = currentTick + partialTick;
+
+        boolean isReRender = !manager.isFirstTick()
+                && currentFrameTime == manager.getLastUpdateTime();
+
+        if (isReRender && instanceId == this.lastRenderedInstance)
+            return;
+
+        this.lastRenderedInstance = instanceId;
+
+        transformStack.resetDirty();
+
+        super.handleAnimations(entity, instanceId, animationState, partialTick);
+
+        transformStack.popStack();
+    }
+
+    @Override
     public void setCustomAnimations(VoidWanderer entity, long instanceId, AnimationState<VoidWanderer> animationState) {
         super.setCustomAnimations(entity, instanceId, animationState);
+
         if (entity.shouldBeExtraAnimated()) {
             float partialTick = animationState.getPartialTick();
-            GeoBone head = this.getAnimationProcessor().getBone("head");
-            if (!entity.isAnimating() || entity.shouldAlwaysAnimateHead()) {
-                this.transformStack.pushRotation(head, Mth.lerp(partialTick, -entity.xRotO, -entity.getXRot()) * ((float)Math.PI / 180F), Mth.lerp(partialTick, Mth.wrapDegrees(-entity.yHeadRotO + entity.yBodyRotO) * ((float)Math.PI / 180F), Mth.wrapDegrees(-entity.yHeadRot + entity.yBodyRot) * ((float)Math.PI / 180F)), 0.0F);
-            }
 
+            GeoBone head = getAnimationProcessor().getBone("head");
+
+            if (head != null) {
+                float headPitch = Mth.lerp(partialTick, entity.xRotO, entity.getXRot()) * Mth.DEG_TO_RAD;
+                float headYaw = Mth.lerp(partialTick, Mth.wrapDegrees(entity.yHeadRotO - entity.yBodyRotO), Mth.wrapDegrees(entity.yHeadRot - entity.yBodyRot)) * Mth.DEG_TO_RAD;
+
+                transformStack.pushRotation(head, -headPitch, -headYaw, 0.0F);
+            }
         }
     }
 

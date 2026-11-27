@@ -35,21 +35,20 @@ public class VoidWandererAttackGoal extends GenericAnimatedWarlockAttackGoal<Voi
 
     @Override
     protected void handleAttackLogic(double distanceSquared) {
+        if (this.target == null) return;
+        float meleeRange = this.meleeRange();
+        float distance = (float) Math.sqrt(distanceSquared);
+        this.mob.getLookControl().setLookAt(this.target);
+
         if (this.mob.isCasting()) {
             super.handleAttackLogic(distanceSquared);
-            return;
         }
         if (this.target == null) {
             super.handleAttackLogic(distanceSquared);
-            return;
         }
         if (this.meleeAnimTimer < 0) {
             super.handleAttackLogic(distanceSquared);
-            return;
         }
-        float meleeRange = this.meleeRange();
-        float distance = (float)Math.sqrt(distanceSquared);
-        this.mob.getLookControl().setLookAt(this.target);
 
         if (this.meleeAnimTimer > 0) {
             this.forceFaceTargetIfNeeded();
@@ -126,6 +125,7 @@ public class VoidWandererAttackGoal extends GenericAnimatedWarlockAttackGoal<Voi
         } else if (this.meleeAnimTimer == 0) {
             this.nextAttack = this.randomizeNextAttack(distance);
             this.resetMeleeAttackInterval(distanceSquared);
+            this.meleeAnimTimer = -1;
         } else if (distance < meleeRange * (float)(this.nextAttack == VoidWanderer.AttackType.Dash ? 3 : 1)) {
             if (this.hasLineOfSight && --this.meleeAttackDelay == 0) {
                 this.doMeleeAction();
@@ -140,19 +140,17 @@ public class VoidWandererAttackGoal extends GenericAnimatedWarlockAttackGoal<Voi
 
     private VoidWanderer.AttackType randomizeNextAttack(float distance) {
         float meleeRange = this.meleeRange();
-        int i;
-        if (distance < meleeRange * 1.5F) {
-            // prefer melee attacks when close
-            i = VoidWanderer.AttackType.values().length - 1;
-        } else {
-            if (this.mob.getRandom().nextFloat() < 0.25F && distance > meleeRange * 2.5F) {
-                return VoidWanderer.AttackType.Dash;
-            }
-
-            i = VoidWanderer.AttackType.values().length;
+        var rand = this.mob.getRandom();
+        if (distance > meleeRange * 8F) {
+            return VoidWanderer.AttackType.Dash;
         }
-
-        return VoidWanderer.AttackType.values()[this.mob.getRandom().nextInt(i)];
+        if (distance < meleeRange * 3F) {
+            VoidWanderer.AttackType[] close = {
+                    VoidWanderer.AttackType.Punch_1, VoidWanderer.AttackType.Punch_2,
+                    VoidWanderer.AttackType.Spin, VoidWanderer.AttackType.Slam};
+            return close[rand.nextInt(close.length)];
+        }
+        return VoidWanderer.AttackType.values()[rand.nextInt(VoidWanderer.AttackType.values().length)];
     }
 
     private void forceFaceTargetIfNeeded() {
@@ -170,14 +168,12 @@ public class VoidWandererAttackGoal extends GenericAnimatedWarlockAttackGoal<Voi
         this.currentAttackType = this.nextAttack;
         if (this.currentAttackType != null) {
             super.currentAttack = this.currentAttackType.data;
-            try {
-                this.voidWanderer.playAnimation(this.currentAttackType.name());
-            } catch (Exception ignored) {}
+            this.voidWanderer.playAnimation(this.currentAttackType.data.animationId);
             this.mob.swing(InteractionHand.MAIN_HAND);
             this.meleeAnimTimer = this.currentAttackType.data.lengthInTicks;
             this.hasDashed = false;
             this.hasHitDash = false;
-            PacketDistributor.sendToPlayersTrackingEntity(this.voidWanderer, new SyncAnimationPacket(this.currentAttackType.toString(), this.voidWanderer), new CustomPacketPayload[0]);
+            PacketDistributor.sendToPlayersTrackingEntity(this.voidWanderer, new SyncAnimationPacket(this.currentAttackType.data.animationId, this.voidWanderer), new CustomPacketPayload[0]);
         }
     }
 
@@ -194,16 +190,31 @@ public class VoidWandererAttackGoal extends GenericAnimatedWarlockAttackGoal<Voi
         return super.isActing() || this.meleeAnimTimer > 0;
     }
 
+    @Override
+    public boolean canUse() {
+        return voidWanderer.isMeleePhase() && super.canUse();
+    }
+
+    @Override
     public boolean canContinueToUse() {
+        if (!voidWanderer.isMeleePhase() && this.meleeAnimTimer <= 0) return false;
         return super.canContinueToUse() || this.meleeAnimTimer > 0;
     }
 
+    @Override
+    public void tick() {
+        super.tick();
+        voidWanderer.setMeleeBusy(this.meleeAnimTimer > 0);
+    }
+
+    @Override
     public void stop() {
         super.stop();
         this.meleeAnimTimer = -1;
         this.queueCombo = null;
         super.currentAttack = null;
         this.currentAttackType = null;
+        voidWanderer.setMeleeBusy(false);
     }
 
     private void spawnVisualEarthquake() {

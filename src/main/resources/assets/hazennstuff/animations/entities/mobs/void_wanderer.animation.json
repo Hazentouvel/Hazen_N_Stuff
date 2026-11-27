@@ -224,7 +224,7 @@
 				}
 			}
 		},
-		"continous_cast": {
+		"continuous_cast": {
 			"loop": true,
 			"animation_length": 0.375,
 			"bones": {

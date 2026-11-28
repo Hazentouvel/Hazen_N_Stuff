@@ -1,5 +1,6 @@
 package net.hazen.hazennstuff.Registries;
 
+import net.hazen.hazennstuff.Entity.Mobs.Bosses.Ember.PossessedSoldier.PossessedSoldierEntity;
 import net.hazen.hazennstuff.Entity.Mobs.Mobs.Blazes.CinderousFurnace.CinderousFurnace;
 import net.hazen.hazennstuff.Entity.Mobs.Mobs.Blazes.TheInferno.TheInferno;
 import net.hazen.hazennstuff.Entity.Mobs.Mobs.VoidWanderer.VoidWanderer;
@@ -482,6 +483,15 @@ public class HnSEntityRegistry {
                     .clientTrackingRange(64)
                     .eyeHeight(2.3F)
                     .build(ResourceLocation.fromNamespaceAndPath(HazenNStuff.MOD_ID, "void_wanderer").toString()));
+
+    // Possessed Soldier
+    public static final DeferredHolder<EntityType<?>, EntityType<PossessedSoldierEntity>> POSSESSED_SOLDIER =
+            ENTITIES.register("possessed_soldier",  () -> EntityType.Builder.<PossessedSoldierEntity>of(PossessedSoldierEntity::new, MobCategory.MONSTER)
+                    .sized(0.85F, 2.3F)
+                    .clientTrackingRange(64)
+                    .eyeHeight(2.3F)
+                    .build(ResourceLocation.fromNamespaceAndPath(HazenNStuff.MOD_ID, "possessed_soldier").toString()
+                    ));
 
 
 

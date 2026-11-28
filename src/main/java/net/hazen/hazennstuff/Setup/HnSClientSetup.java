@@ -2,6 +2,7 @@ package net.hazen.hazennstuff.Setup;
 
 import io.redspace.ironsspellbooks.entity.mobs.keeper.KeeperRenderer;
 import io.redspace.ironsspellbooks.entity.spells.fiery_dagger.FieryDaggerRenderer;
+import net.hazen.hazennstuff.Entity.Mobs.Bosses.Ember.PossessedSoldier.PossessedSoldierRenderer;
 import net.hazen.hazennstuff.Entity.Mobs.Mobs.VoidWanderer.VoidWandererRenderer;
 import net.hazen.hazennstuff.Entity.Projectiles.FrostburnDagger.FrostburnDaggerProjectileRenderer;
 import net.hazen.hazennstuff.Entity.Spells.Blood.BoneBolt.BoneBoltRenderer;
@@ -150,6 +151,7 @@ public class HnSClientSetup {
         event.registerEntityRenderer(HnSEntityRegistry.THE_INFERNO.get(), TheInfernoRenderer::new);
         event.registerEntityRenderer(HnSEntityRegistry.SUMMON_KEEPER.get(), KeeperRenderer::new);
         event.registerEntityRenderer(HnSEntityRegistry.VOID_WANDERER.get(), VoidWandererRenderer::new);
+        event.registerEntityRenderer(HnSEntityRegistry.POSSESSED_SOLDIER.get(), PossessedSoldierRenderer::new);
 
 
         /*

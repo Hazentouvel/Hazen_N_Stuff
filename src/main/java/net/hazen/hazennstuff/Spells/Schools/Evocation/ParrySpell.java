@@ -39,11 +39,11 @@ public class ParrySpell extends AbstractSpell {
                 .setMaxLevel(5)
                 .setCooldownSeconds((double)3.0F)
                 .build();
-        this.manaCostPerLevel = 15;
+        this.manaCostPerLevel = 5;
         this.baseSpellPower = 5;
         this.spellPowerPerLevel = 1;
         this.castTime = 0;
-        this.baseManaCost = 30;
+        this.baseManaCost = 20;
     }
 
     public CastType getCastType() {

@@ -1,8 +1,9 @@
-PolyForm Shield License 1.0.0
+All Rights Reserved
 
 You CAN
 - Use this mod in a modpack.
 - Submit Pull Requests to this repository.
+- Make videos with the mod.
 
 You CANNOT
-- Use or redistribute any assets of this mod, even for personal use.
+- Use or redistribute any assets of this mod, even for personal use without permission.

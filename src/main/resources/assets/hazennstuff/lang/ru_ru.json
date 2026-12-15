@@ -1,0 +1,1335 @@
+{
+
+  "key.hazennstuff.group": "Hazen 'n Stuff Abilities",
+  "key.hazennstuff.ability_1": "Armor Ability 1",
+  "key.hazennstuff.ability_2": "Armor Ability 2",
+
+
+
+  "tooltip.hazennstuff.shift": "Зажмите §eShift§r для подробностей",
+
+  "enchantment.hazennstuff.fire_attunement": "Сонастройка на Огонь",
+  "enchantment.hazennstuff.ice_attunement": "Сонастройка на Лёд",
+  "enchantment.hazennstuff.nature_attunement": "Сонастройка на Природу",
+  "enchantment.hazennstuff.lightning_attunement": "Сонастройка на Молнию",
+  "enchantment.hazennstuff.ender_attunement": "Сонастройка на Эндер",
+  "enchantment.hazennstuff.blood_attunement": "Сонастройка на Кровь",
+  "enchantment.hazennstuff.evocation_attunement": "Сонастройка на Призыв",
+  "enchantment.hazennstuff.holy_attunement": "Сонастройка на Святость",
+  "enchantment.hazennstuff.radiance_attunement": "Сонастройка на Сияние",
+  "enchantment.hazennstuff.shadow_attunement": "Сонастройка на Тень",
+  "enchantment.hazennstuff.cosmic_attunement": "Сонастройка на Космос",
+  "enchantment.hazennstuff.hydro_attunement": "Сонастройка на Воду",
+  "enchantment.hazennstuff.technomancy_attunement": "Сонастройка на Техномантию",
+  "enchantment.hazennstuff.occult_attunement": "Сонастройка на Оккультизм",
+  "enchantment.hazennstuff.eldritch_attunement": "Сонастройка на Потусторонье",
+
+  "enchantment.hazennstuff.arcane_affinity": "Родство с Арканой",
+  "enchantment.hazennstuff.cinderkissed": "Поцелованный пеплом",
+
+
+  "tooltip.hazennstuff.atlas_lore": "Скорбь да воцарит в сердце...",
+
+  "spell.hazennstuff.ionic_splitter_ignition.description": "Ионное Воспламенение пробудило Ионного Расщепителя ото спячки...",
+
+  "curio.hazennstuff.scroll_sheath.description": "§sПерезарядка всех заклинаний была сброшена!",
+
+
+  "ui.hazennstuff.staff_resonation": "Это заклинание требует особого посоха для создания...",
+  "ui.hazennstuff.armor_resonation": "Это заклинание требует особого комплекта брони для создания...",
+  "ui.hazennstuff.weapon_resonation": "Это заклинание требует особого оружия для создания...",
+  "ui.hazennstuff.spellbook_resonation": "Это заклинание требует особой книги заклинаний для создания...",
+  "ui.hazennstuff.item_resonation": "Это заклинание требует особого предмета для создания...",
+  "ui.hazennstuff.material_resonation": "Это заклинание требует особого материала для создания...",
+
+  "item.hazennstuff.mana_crystal.description": "Кристалл Маны",
+  "item.hazennstuff.life_crystal.description": "Кристалл Жизни",
+  "item.hazennstuff.spirit_crystal.description": "Кристалл Духа",
+
+  "item.hazennstuff.ionic_splitter_dormant.description": "В этом клинке нет искры... Возможно, заклинание послужит искрой для этого дремлющего клинка...",
+
+  "item.hazennstuff.calamity_fables.description": "Отсылка к Calamity Fables.",
+  "item.hazennstuff.calamity.description": "Отсылка к моду Calamity.",
+  "item.hazennstuff.jojo.description": "Отсылка к Jojo's Bizarre Adventure.",
+  "item.hazennstuff.neru.description": "Отсылка к Neru Akita.",
+  "item.hazennstuff.ultrakill.description": "Отсылка к Ultrakill.",
+  "item.hazennstuff.terraria.description": "Отсылка к Terraria.",
+  "item.hazennstuff.crk.description": "Отсылка к Cookie Run Kingdom.",
+  "item.hazennstuff.honkai_star_rail.description": "Отсылка к Honkai Star Rail.",
+  "item.hazennstuff.mothic_witch.description": "Этот комплект брони посвящён Moth.",
+  "item.hazennstuff.abberant_predator.description": "Этот комплект брони посвящён Ill9ustratedSky.",
+  "item.hazennstuff.hazel.description": "Собственный комплект брони Hazen.",
+  "item.hazennstuff.cat.description": "Это посвящено моей хорошей подруге, Catherine",
+  "item.hazennstuff.frieren.description": "Отсылка к анип 'Фрирен, провожающая в последний путь'.",
+  "item.hazennstuff.miku.description": "Это отсылка к Hatsune Miku.",
+  "item.hazennstuff.teto.description": "Это отсылка к Kasane Teto.",
+  "item.hazennstuff.atlas.description": "Этот комплект брони посвящён FoxeLocklear.",
+  "item.hazennstuff.calamitas.description": "Отсылка к моду Calamity. Этот комплект брони хорошо резонирует с кузницей свитков...",
+  "item.hazennstuff.lemon_god.description": "Комплект брони, посвящённый My401k.",
+  "item.hazennstuff.iron431.description": "Комплект брони, посвящённый Iron431, создателю Iron's Spells 'n Spellbooks.",
+  "item.hazennstuff.fireblossom_armor.description": "Это посвящено MtheNinja.",
+  "item.hazennstuff.arbitrium_robes.description": "Это посвящено Amadhe.",
+  "item.hazennstuff.dark_ritual_templar.description": "Различать Потусторонье... Этот комплект брони посвящён Ace_The_Eldritch_King.",
+  "item.hazennstuff.sacred_robes.description": "Комплект брони, посвящённый Smalls, создателю Iron's Spells 'n Spellbooks.",
+
+  "rarity.hazennstuff_rarity_fire.name": "Целованный Пламенем",
+  "rarity.hazennstuff_rarity_ice.name": "Обмороженный",
+  "rarity.hazennstuff_rarity_nature.name": "Расцветший",
+  "rarity.hazennstuff_rarity_lightning.name": "Ионизированный",
+  "rarity.hazennstuff_rarity_blood.name": "Жизнерадостный",
+  "rarity.hazennstuff_rarity_ender.name": "Эндерконический",
+  "rarity.hazennstuff_rarity_holy.name": "Божественный",
+  "rarity.hazennstuff_rarity_evocation.name": "Рукотворный",
+  "rarity.hazennstuff_rarity_shadow.name": "Затенённый",
+  "rarity.hazennstuff_rarity_radiance.name": "Светящийся",
+  "rarity.hazennstuff_rarity_eldritch.name": "Эзотерический",
+  "rarity.hazennstuff_rarity_cosmic.name": "Космический",
+  "rarity.hazennstuff_rarity_deus.name": "Просвещенный",
+  "rarity.hazennstuff_rarity_hydro.name": "Водный",
+  "rarity.hazennstuff_rarity_fireblossom.name": "Огнецветущий",
+
+  "item.hazennstuff.tyros_loot_bag": "Мешочек сюрпризов Несющего Плямя ",
+  "item.hazennstuff.tyros_loot_bag.desc": "ПКМ для открытия. Выпадает добыча из хранилища Цитадели.",
+
+
+  "item.hazennstuff.excalibur_fragment": "Фрагмент Экскалибура",
+  "item.hazennstuff.deus_essence": "Сущность Бога",
+  "item.hazennstuff.nether_star_fragment": "Осколок Звезды Незера",
+  "item.hazennstuff.catalyst": "Катализатор",
+  "item.hazennstuff.stardust": "Звездопыль",
+  "item.hazennstuff.arcane_sea_shell": "Арканная Морская раковина",
+  "item.hazennstuff.elder_guardian_spine": "Позвоночник Древнего Стража",
+  "item.hazennstuff.runestone_fragments": "Осколки Рунного камня",
+  "item.hazennstuff.permafrost_fragment": "Фрагмент Вечной мерзлоты",
+  "item.hazennstuff.charred_bones": "Обгоревшие Кости",
+  "item.hazennstuff.charred_bones.guide": "Убейте Визер-скелета для получения Обгоревших Костей.",
+  "item.hazennstuff.overgrown_bone": "Переросшая кость",
+  "item.hazennstuff.overgrown_bone.guide": "Убейте Болотника для получения Переросших костей.",
+  "item.hazennstuff.flaming_template": "Пылающий Шаблон",
+  "item.hazennstuff.divine_mold": "Божественное Лекало",
+  "item.hazennstuff.storm_weave": "Штормовое Переплетение",
+  "item.hazennstuff.spider_fang": "Клык паука",
+  "item.hazennstuff.spider_fang.guide": "Клык паука",
+  "item.hazennstuff.prismatic_shard": "Призматический осколок",
+  "item.hazennstuff.volt_core": "Электрическое Ядро",
+  "item.hazennstuff.solar_core": "Солнечное Ядро",
+
+  "item.hazennstuff.zenalite_ingot": "Слиток Зеналита",
+  "item.hazennstuff.rose_gold_ingot": "Слиток Розового Золота",
+  "item.hazennstuff.chlorophyte_ingot": "Слиток Хлорофита",
+  "item.hazennstuff.dreadsteel_ingot": "Слиток Стали ужаса",
+  "item.hazennstuff.hallowed_ingot": "Священный слиток",
+  "item.hazennstuff.demonite_ingot": "Слиток Демонита",
+  "item.hazennstuff.steel_ingot": "Слиток Стали",
+  "item.hazennstuff.cosmic_gold_ingot": "Слиток Космического Золота",
+
+  "item.hazennstuff.raw_zenalite": "Необработанный Зеналит",
+  "item.hazennstuff.raw_zenalite.guide": "Оно дремлет... прикосновение бога или тепло звезды могут пробудить этот минерал...",
+  "item.hazennstuff.dreadstone": "Сталь ужаса",
+  "item.hazennstuff.crude_metal": "Необработанная Сталь",
+  "item.hazennstuff.chlorophyte_chunk": "Кусок хлорофита",
+  "item.hazennstuff.shadestone": "Камень теней",
+  "item.hazennstuff.rose_quartz": "Розовый Кварц",
+  "item.hazennstuff.starkissed_zenalite": "Целованный звездой Зеналит",
+
+  "item.hazennstuff.pyrium_nugget": "Кусочек Пириума",
+  "item.hazennstuff.steel_nugget": "Кусочек Стали",
+  "item.hazennstuff.silver_scraps": "Ошмётки серебра",
+
+  "item.hazennstuff.glowing_mushroom": "Светящийся Гриб",
+  "item.hazennstuff.glowing_mushroom.guide": "Смешайте светящиеся чернилами с грибами, чтобы получить светящиеся грибы.",
+  "item.hazennstuff.shadow_scale": "Теневая чешуйка",
+  "item.hazennstuff.shadow_scale.guide": "Убейте Фантома для получения Теневой чешуйки.",
+  "item.hazennstuff.nightmare_fuel": "Топливо из Кошмаров",
+
+  "item.hazennstuff.cloth_of_the_flamebearer": "Плащ Несущего Пламя",
+  "item.hazennstuff.cloth_of_the_flamebearer.guide": "В некоторых эхо всё ещё сохранились остатки несущего плямя...",
+  "item.hazennstuff.lemon": "Лимон",
+  "item.hazennstuff.lemon.guide": "Когда Жизнь даёт тебе лимоны...",
+  "item.hazennstuff.divine_lemon": "Божественный лимон",
+  "item.hazennstuff.divine_lemon.guide": "Восхитительный!",
+  "item.hazennstuff.fried_ice_spider_egg": "Жареное яйцо Ледяного паука",
+  "item.hazennstuff.fried_ice_spider_egg.guide": "Ммм, Я съел малыша.",
+  "item.hazennstuff.corn_beef": "Солонина",
+  "item.hazennstuff.corn_beef.guide": "Ммм, солонина...",
+
+
+  "item.hazennstuff.void_wanderer_egg": "Яйцо Странника Пустоты",
+  "item.hazennstuff.the_recluse_egg": "Яйцо отшельника",
+  "item.hazennstuff.servant_of_ender_egg": "Яйцо Слуги Эндера",
+
+  "item.hazennstuff.radiance_upgrade_orb": "Сфера улучшения Сияния",
+  "item.hazennstuff.shadow_upgrade_orb": "Сфера улучшения Тени",
+  "item.hazennstuff.cosmic_upgrade_orb": "Сфера улучшения Космоса",
+  "item.hazennstuff.eldritch_upgrade_orb": "Сфера улучшения Потусторонья",
+  "item.hazennstuff.melee_upgrade_orb": "Сфера улучшения Ближнего боя",
+  "item.hazennstuff.archery_upgrade_orb": "Сфера улучшения Лучника",
+  "item.hazennstuff.health_upgrade_orb": "Сфера улучшения Здоровья",
+  "item.hazennstuff.hydro_upgrade_orb": "Сфера улучшения Воды",
+
+
+  "item.hazennstuff.concentrated_upgrade_orb_fire": "Сосредоточенная сфера улучшения Огня",
+  "item.hazennstuff.concentrated_upgrade_orb_ice": "Сосредоточенная сфера улучшения Льда",
+  "item.hazennstuff.concentrated_upgrade_orb_nature": "Сосредоточенная сфера улучшения Природы",
+  "item.hazennstuff.concentrated_upgrade_orb_lightning": "Сосредоточенная сфера улучшения Молнии",
+  "item.hazennstuff.concentrated_upgrade_orb_ender": "Сосредоточенная сфера улучшения Эндера",
+  "item.hazennstuff.concentrated_upgrade_orb_blood": "Сосредоточенная сфера улучшения Крови",
+  "item.hazennstuff.concentrated_upgrade_orb_holy": "Сосредоточенная сфера улучшения Света",
+  "item.hazennstuff.concentrated_upgrade_orb_evocation": "Сосредоточенная сфера улучшения Призыва",
+  "item.hazennstuff.concentrated_upgrade_orb_eldritch": "Сосредоточенная сфера улучшения Потусторонья",
+  "item.hazennstuff.concentrated_upgrade_orb_radiance": "Сосредоточенная сфера улучшения СИяния",
+  "item.hazennstuff.concentrated_upgrade_orb_shadow": "Сосредоточенная сфера улучшения Тени",
+  "item.hazennstuff.concentrated_upgrade_orb_cosmic": "Сосредоточенная сфера улучшения Космоса",
+
+  "item.hazennstuff.radiance_rune": "Руна Сияния",
+  "item.hazennstuff.eldritch_rune": "Руна Потусторонья",
+  "item.hazennstuff.shadow_rune": "Руна Тени",
+  "item.hazennstuff.melee_rune": "Руна Ближнего боя",
+  "item.hazennstuff.archery_rune": "Руна Лучника",
+  "item.hazennstuff.health_rune": "Руна Здоровья",
+  "item.hazennstuff.cosmic_rune": "Руна Космоса",
+  "item.hazennstuff.hydro_rune": "Руна Воды",
+
+
+  "item.hazennstuff.ruptured": "Разбитый кристалл маны",
+  "item.hazennstuff.refined": "Обработанный кристалл маны",
+  "item.hazennstuff.reinforced": "Укреплённый кристалл маны",
+  "item.hazennstuff.radiance": "Сияющий кристалл маны",
+
+  "item.hazennstuff.abstract": "Абстрактный кристал духа",
+  "item.hazennstuff.advanced": "Развитый кристал духа",
+  "item.hazennstuff.abomination": "Мерзкий кристал духа",
+  "item.hazennstuff.absolute": "Абсолютный кристал духа",
+
+  "item.hazennstuff.shattered": "Расколотый кристалл жизни",
+  "item.hazennstuff.sacred": "Неприкосновенный кристалл жизни",
+  "item.hazennstuff.strengthened": "Усиленный кристалл жизни",
+  "item.hazennstuff.singularity": "Особенный кристалл жизни",
+
+
+  "item.irons_spellbooks.chained_book.guide": "Несущие пламя хранят свои секреты от других школ здесь...",
+
+
+  "item.hazennstuff.energized_core_spellbook": "Книга заклинаний «Заряженное ядро»",
+  "item.hazennstuff.energized_core_spellbook.guide": "Это ядро резонирует не только с электричеством...",
+  "item.hazennstuff.golden_shower_spellbook": "Золотой дождь",
+  "item.hazennstuff.golden_shower_spellbook.description": "Отсылка к Террарии. Эта книга заклинаний хорошо резонирует с кузницей свитков...",
+
+  "item.hazennstuff.golden_shower_spellbook.guide": "Фу~у...",
+
+
+  "item.hazennstuff.galvanized_sheath": "Гальванизированные Ножны",
+  "item.hazennstuff.galvanized_sheath.desc": "При ударе разит врагов разрядом молнии.",
+  "item.hazennstuff.galvanized_sheath.guide": "Поразите врагов разрядом молнии.",
+  "item.hazennstuff.scroll_sheath": "Чехол для свитков",
+  "item.hazennstuff.scroll_sheath.desc": "При попадании накладывайте на врагов проклятие истощения маны и сглаз, а также сбрасывайте время восстановления ваших заклинаний.",
+  "item.hazennstuff.scroll_sheath.guide": "Вызывает истощения маны и сглаз на ваших недругов и сбрасывает восстановление всех заклинаний при ударе.",
+
+
+  "item.hazennstuff.arbitrium_wings": "Крылья Арбитрума",
+  "item.hazennstuff.arbitrium_wings.guide": "Носите крылья из Арканы.",
+
+
+  "item.hazennstuff.ring_of_efficiency": "Кольцо Эффективности",
+
+
+  "item.hazennstuff.pendant_of_harmony": "Кулон Гармонии",
+  "item.hazennstuff.pendant_of_harmony.desc": "Оно мерцает, заставляя ваше тело чувствовать себя гораздо стабильным...",
+  "item.hazennstuff.pendant_of_harmony.description": "Ваше тело было настроено, вы больше не телепортируетесь в хаотичном направлении...",
+
+  "item.hazennstuff.blade_of_the_legate": "Клинок Легата",
+  "item.hazennstuff.blade_of_the_legate.desc": "Символ, свидетельствующий о звании легата...",
+  "item.hazennstuff.the_prefects_ring": "Кольцо Префекта",
+  "item.hazennstuff.the_prefects_ring.desc": "Ценное имущество, свидетельствующее о звании префекта...",
+  "item.hazennstuff.the_tribunes_medallion": "Медальон Трибуна",
+  "item.hazennstuff.the_tribunes_medallion.desc": "Медальон, свидетельствующий о звании трибуна...",
+  "item.hazennstuff.legionnaire_curios.description": "Этот антиквариат, похоже, резонирует с определённым заклинанием...",
+
+
+
+  "block.hazennstuff.phantasmium": "Фантазмиум",
+  "block.hazennstuff.abysslate": "Бездносланец",
+
+
+  "block.hazennstuff.zenalite_deepslate_ore": "Зеналитоносный глубинный сланец",
+  "block.hazennstuff.zenalite_stone_ore": "Зеналитоносный камень",
+  "block.hazennstuff.zenalite_abysslate_ore": "Зеналитоносный бездносланец",
+  "block.hazennstuff.zenalite_voidstone_ore": "Зеналитоносный пустокамень",
+  "block.hazennstuff.zenalite_end_stone_ore": "Зеналитоносный эндерняк",
+
+  "block.hazennstuff.solar_core_blackstone_ore": "Чернит с Солнечным Ядром",
+  "block.hazennstuff.solar_core_netherrack_ore": "Незерак с Солнечным Ядром",
+
+  "block.hazennstuff.chlorophyte_ore": "Руда хлорофита",
+
+  "block.hazennstuff.dreadstone_ore": "Руда стали ужаса",
+
+  "block.hazennstuff.runestone_slag": "Рунношлак",
+  "block.hazennstuff.aquastone": "Водокамень",
+
+  "block.hazennstuff.fireblossom": "Огнецвет",
+
+
+  "block.hazennstuff.voidstone": "Пустокамень",
+  "block.hazennstuff.cobbled_voidstone": "Колотый Пустокамень",
+
+
+  "block.hazennstuff.zenalite_bricks": "Зеналитовые кирпичи",
+  "block.hazennstuff.zenalite_brick_stairs": "Ступеньки из зеналитового кирпича",
+  "block.hazennstuff.zenalite_brick_slab": "Плита из зеналитового кирпича",
+  "block.hazennstuff.zenalite_brick_wall": "Ограда из зеналитового кирпича",
+
+  "block.hazennstuff.mossy_mud_bricks": "Мшистые Саманные Кирпичи",
+  "block.hazennstuff.mossy_mud_brick_stairs": "Мшистые Саманные Ступеньки",
+  "block.hazennstuff.mossy_mud_brick_slab": "Мшистая Саманная Плита",
+  "block.hazennstuff.mossy_mud_brick_wall": "Мшистая Саманная Ограда",
+
+  "block.hazennstuff.zenalite_block": "Блок Зеналита",
+  "block.hazennstuff.mithril_block": "Блок Мифрила",
+  "block.hazennstuff.pyrium_block": "Блок Пириума",
+  "block.hazennstuff.arcane_steel_block": "Блок ВОлшебной Стали",
+
+  "block.hazennstuff.wisewood_sapling": "Саженец Мудродерева",
+  "block.hazennstuff.wisewood_planks": "Мудродеревые доски",
+  "block.hazennstuff.wisewood_door": "Мудродеревая дверь",
+  "block.hazennstuff.wisewood_slab": "Мудродеревая плита",
+  "block.hazennstuff.wisewood_fence": "Мудродеревый забор",
+  "block.hazennstuff.wisewood_fence_gate": "Мудродеревая калитка",
+  "block.hazennstuff.wisewood_stairs": "Мудродеревые ступеньки",
+  "block.hazennstuff.wisewood_leaves": "Мудродеревая листва",
+  "block.hazennstuff.wisewood_log": "Мудродеревое бревно",
+  "block.hazennstuff.wisewood_wood": "Мудродерево",
+  "block.hazennstuff.stripped_wisewood_log": "Обтёсанное мудродеревое бревно",
+  "block.hazennstuff.stripped_wisewood_wood": "Обтёсанное мудродерево",
+  "block.hazennstuff.wisewood_trapdoor": "Мудродеревый люк",
+  "block.hazennstuff.wisewood_button": "Мудродеревая кнопка",
+  "block.hazennstuff.wisewood_pressure_plate": "Мудродеревая нажимная плита",
+
+  "block.hazennstuff.frostbite_birch_sapling": "Саженец Морозной берёзы",
+  "block.hazennstuff.frostbite_birch_planks": "Доски из Морозной берёзы",
+  "block.hazennstuff.frostbite_birch_nailed_planks": "Прибитые доски из Морозной берёзы",
+  "block.hazennstuff.frostbite_birch_slab": "Плита из Морозной берёзы",
+  "block.hazennstuff.frostbite_birch_fence": "Забор из Морозной берёзы",
+  "block.hazennstuff.frostbite_birch_fence_gate": "Калитка из Морозной берёзы",
+  "block.hazennstuff.frostbite_birch_stairs": "Ступеньки из Морозной берёзы",
+  "block.hazennstuff.permafrost_leaves": "Листва Морозной берёзы",
+  "block.hazennstuff.frostbite_birch_log": "Бревно Морозной берёзы",
+  "block.hazennstuff.frostbite_birch_wood": "Морозная берёза",
+  "block.hazennstuff.stripped_frostbite_birch_log": "Обтёсанное бревно из Морозной берёзы",
+  "block.hazennstuff.stripped_frostbite_birch_wood": "Обтёсанная Морозная берёза",
+  "block.hazennstuff.frostbite_birch_button": "Кнопка из Морозной берёзы",
+  "block.hazennstuff.frostbite_birch_pressure_plate": "Нажимная плита из Морозной берёзы",
+
+
+
+  "item.hazennstuff.fireblossom_rapier": "Рапира Огнецвета",
+  "item.hazennstuff.firebrand": "Поджигатель",
+  "item.hazennstuff.draconic_splitter": "Расщепитель Драконов",
+  "item.hazennstuff.ravens_bane": "Бич Ворона",
+  "item.hazennstuff.ravens_bane.description": "Обнажите оружие великого инфернального мага. Это оружие хорошо резонирует со свитком-кузницей...",
+  "item.hazennstuff.volcano": "Вулкан",
+  "item.hazennstuff.war_flaming_lance": "Копьё Пламени Войны",
+
+  "item.hazennstuff.infernal_immolater_dormant": "Инфернальный Сжигатель",
+  "item.hazennstuff.infernal_immolater_t1": "Инфернальный Сжигатель",
+  "item.hazennstuff.infernal_immolater_t2": "Инфернальный Сжигатель",
+  "item.hazennstuff.infernal_immolater_t3": "Инфернальный Сжигатель",
+
+  "item.hazennstuff.ice_pike": "Ледяная Пика",
+  "item.hazennstuff.frostburn_dagger": "Кинжал Ледяного пламени",
+
+  "item.hazennstuff.glacial_reaver_dormant": "Ледяной Похититель",
+  "item.hazennstuff.glacial_reaver_t1": "Ледяной Похититель",
+  "item.hazennstuff.glacial_reaver_t2": "Ледяной Похититель",
+  "item.hazennstuff.glacial_reaver_t3": "Ледяной Похититель",
+
+  "item.hazennstuff.skyscorcher": "Небесный поджигатель",
+  "item.hazennstuff.skyscorcher.description": "Раскаленный добела топор, выкованный из булавы из Судебных палат. Действует как булава.",
+  "item.hazennstuff.beongae": "Молния",
+
+  "item.hazennstuff.ionic_splitter_dormant": "Ионный расщепитель",
+  "item.hazennstuff.ionic_splitter_t1": "Ионный расщепитель",
+  "item.hazennstuff.ionic_splitter_t2": "Ионный расщепитель",
+  "item.hazennstuff.ionic_splitter_t3": "Ионный расщепитель",
+
+  "item.hazennstuff.bountiful_harvest": "Богатый урожай",
+  "item.hazennstuff.thorn_chakram": "Шипастый чакрам",
+  "item.hazennstuff.blade_of_grass": "Травяной клинок",
+
+  "item.hazennstuff.o_fortuna_dormant": "О' Фортуна",
+  "item.hazennstuff.o_fortuna_t1": "О' Фортуна",
+  "item.hazennstuff.o_fortuna_t2": "О' Фортуна",
+  "item.hazennstuff.o_fortuna_t3": "О' Фортуна",
+
+  "item.hazennstuff.vampire_knives": "Вампирские ножи",
+  "item.hazennstuff.vampire_knives.description": "Отсылка к Террарии. ПКМ, что бы бросить ножи.",
+
+  "item.hazennstuff.devastator_dormant": "Опустошитель",
+  "item.hazennstuff.devastator_t1": "Опустошитель",
+  "item.hazennstuff.devastator_t2": "Опустошитель",
+  "item.hazennstuff.devastator_t3": "Опустошитель",
+
+  "item.hazennstuff.obsidian_claymore": "Обсидиановый Клеймор",
+
+  "item.hazennstuff.umbranova_dormant": "Умбранова",
+  "item.hazennstuff.umbranova_t1": "Умбранова",
+  "item.hazennstuff.umbranova_2": "Умбранова",
+  "item.hazennstuff.umbranova_t3": "Умбранова",
+
+  "item.hazennstuff.hammer_of_justice": "Молот правосудия",
+  "item.hazennstuff.excalibur": "Экскалибур",
+  "item.hazennstuff.hazens_excalibur": "Экскалибур",
+  "item.hazennstuff.excalibur_divine_gold": "Экскалибур",
+  "item.hazennstuff.divine_greatsword": "Божественный Двуручный меч",
+
+  "item.hazennstuff.justice_dormant": "Справедливость",
+  "item.hazennstuff.justice_t1": "Справедливость",
+  "item.hazennstuff.justice_t2": "Справедливость",
+  "item.hazennstuff.justice_t3": "Справедливость",
+
+  "item.hazennstuff.spectrum": "Спектр",
+  "item.hazennstuff.hammush": "Огрибатор",
+  "item.hazennstuff.meowmere": "Мяумур",
+  "item.hazennstuff.terraprisma": "Террапризма",
+
+  "item.hazennstuff.shimmer_dormant": "Мерцание",
+  "item.hazennstuff.shimmer_t1": "Мерцание",
+  "item.hazennstuff.shimmer_t2": "Мерцание",
+
+  "item.hazennstuff.ancient_warriors_axe": "Древний боевой топор",
+  "item.hazennstuff.malice": "Злоба",
+
+  "item.hazennstuff.provocation_dormant": "Провокация",
+  "item.hazennstuff.provocation_t1": "Провокация",
+  "item.hazennstuff.provocation_t2": "Провокация",
+  "item.hazennstuff.provocation_t3": "Провокация",
+
+  "item.hazennstuff.soul_reaper": "Жнец душ",
+  "item.hazennstuff.lights_bane": "Бич Света",
+  "item.hazennstuff.nights_edge": "Грань Ночи",
+  "item.hazennstuff.nights_edge.description": "Отсылка к Террарии. Раскрйо силу Грани Ночи. Это оружие хорошо резонирует со свитком-кузницей...",
+  "item.hazennstuff.true_nights_edge": "Истинная Грань Ночи",
+  "item.hazennstuff.true_nights_edge.description": "Отсылка к Террарии. Высвободи силу Истинной Грани Ночи. Это оружие хорошо резонирует со свитком-кузницей...",
+
+  "item.hazennstuff.twilight_dormant": "Сумерки",
+  "item.hazennstuff.twilight_t1": "Сумерки",
+  "item.hazennstuff.twilight_t2": "Сумерки",
+
+  "item.hazennstuff.eclipse": "Затмение",
+
+  "item.hazennstuff.starfury": "Звёздная ярость",
+  "item.hazennstuff.astralite_cleaver": "Астралитовый тесак",
+
+  "item.hazennstuff.tidal_wave": "Приливная Волна",
+
+  "item.hazennstuff.the_devourer": "Пожиратель",
+
+  "item.hazennstuff.mage_bane": "Истребитель магов",
+  "item.hazennstuff.legionnaire_warlock_axe": "Топор Легионера-Колдуна",
+  "item.hazennstuff.dawnmaker": "Рассвет",
+  "item.hazennstuff.muramasa": "Мурамаса",
+
+
+
+
+  "item.hazennstuff.spectral_pickaxe": "Спектральная Кирка",
+  "item.hazennstuff.pickaxe_axe": "Киркотопор",
+  "item.hazennstuff.pickaxe_axe_divine_gold": "Топокирка",
+
+
+
+  "item.hazennstuff.soulcalling_scepter": "Скипетр Призыва Душ",
+  "item.hazennstuff.soulcalling_scepter.description": "Этот посох обладает огромной силой, которой его наделил Несущий Пламя... Этот скипетр хорошо резонирует с определённым огненным заклинанием...",
+
+  "item.hazennstuff.blossom_of_the_enchantress": "Цветок Чародейки",
+  "item.hazennstuff.white_lily_staff": "Посох Белой Лилии",
+
+  "item.hazennstuff.enderconic_scepter": "Эндерконический скипетр",
+
+  "item.hazennstuff.grimoire_staff": "Посох-Гримуар",
+
+  "item.hazennstuff.divine_scepter": "Божественный скипетр",
+
+  "item.hazennstuff.dawn": "Рассвет",
+  "item.hazennstuff.glassweaver_scepter": "Скипетр Стеклоткача",
+
+  "item.hazennstuff.dusk": "Сумерки",
+  "item.hazennstuff.ceaseless_void": "Нескончаемая Пустота",
+
+  "item.hazennstuff.nexus": "Нексус",
+
+  "item.hazennstuff.coralite_cane": "Кораллитовая Трость",
+
+  "item.hazennstuff.rod_of_discord": "Жезл Раздора",
+  "item.hazennstuff.rod_of_discord.description": "Отсылка к Террарии. Эта палочка хорошо резонирует с кузницей свитков...",
+  "item.hazennstuff.rod_of_harmony": "Жезл Гармонии",
+  "item.hazennstuff.rod_of_harmony.description": "Отсылка к Террарии. Эта скипетр хорошо резонирует с кузницей свитков...",
+
+  "item.hazennstuff.insania_aeternus": "Вечное Безумие",
+
+  "item.hazennstuff.frieren_staff": "Посох Фрирен",
+  "item.hazennstuff.wisewood_cane": "Трость из мудродерева",
+
+
+  "item.hazennstuff.geckolib_creaking_helmet": "Скрипучая маска",
+  "item.hazennstuff.geckolib_creaking_chestplate": "Скрипучий нагрудник",
+  "item.hazennstuff.geckolib_creaking_leggings": "Скрипучие поножи",
+  "item.hazennstuff.geckolib_creaking_boots": "Скрипучие ботинки",
+
+  "item.hazennstuff.geckolib_seraph_helmet": "Забрало Серафима",
+  "item.hazennstuff.geckolib_seraph_chestplate": "Доспехи Серафима",
+  "item.hazennstuff.geckolib_seraph_leggings": "Поножи Серафима",
+  "item.hazennstuff.geckolib_seraph_boots": "Сандалии Серафима",
+
+  "item.hazennstuff.geckolib_charged_scourge_helmet": "Маска Пустынного Бича",
+  "item.hazennstuff.geckolib_charged_scourge_chestplate": "Чешуйчатая кольчуга Пустынного Бича",
+  "item.hazennstuff.geckolib_charged_scourge_leggings": "Наколенники Пустынного Бича",
+  "item.hazennstuff.geckolib_charged_scourge_boots": "Ступни Пустынного Бича",
+
+  "item.hazennstuff.geckolib_soul_flame_helmet": "Маска Пламени Души",
+  "item.hazennstuff.geckolib_soul_flame_chestplate": "Нагрудник Пламени Души",
+  "item.hazennstuff.geckolib_soul_flame_leggings": "Поножи Пламени Души",
+  "item.hazennstuff.geckolib_soul_flame_boots": "Сандалии Пламени Души",
+
+  "item.hazennstuff.geckolib_supreme_witch_helmet": "Шляпа Верховной Ведьмы",
+  "item.hazennstuff.geckolib_supreme_witch_chestplate": "Роба Верховной Ведьмы",
+  "item.hazennstuff.geckolib_supreme_witch_leggings": "Штаны Верховной Ведьмы",
+  "item.hazennstuff.geckolib_supreme_witch_boots": "Ботинки Верховной Ведьмы",
+
+  "item.hazennstuff.geckolib_cryogenic_ruler_helmet": "Корона Криогенного Владыки",
+  "item.hazennstuff.geckolib_cryogenic_ruler_chestplate": "Кираса Криогенного Владыки",
+  "item.hazennstuff.geckolib_cryogenic_ruler_leggings": "Поножи Криогенного Владыки",
+  "item.hazennstuff.geckolib_cryogenic_ruler_boots": "Сапоги Вьюги",
+
+  "item.hazennstuff.geckolib_ender_dragon_helmet": "Рога Дракона Края",
+  "item.hazennstuff.geckolib_ender_dragon_chestplate": "Нагрудник Дракона Края",
+  "item.hazennstuff.geckolib_ender_dragon_leggings": "Поножи Дракона Края",
+  "item.hazennstuff.geckolib_ender_dragon_boots": "Ботинки Дракона Края",
+
+  "item.hazennstuff.geckolib_flesh_mass_helmet": "Шлем Мясной Массы",
+  "item.hazennstuff.geckolib_flesh_mass_chestplate": "Нагрудник Мясной Массы",
+  "item.hazennstuff.geckolib_flesh_mass_leggings": "Поножи Мясной Массы",
+  "item.hazennstuff.geckolib_flesh_mass_boots": "Ботинки Мясной Массы",
+
+  "item.hazennstuff.geckolib_dark_ritual_templar_helmet": "Волосы некой женщины",
+  "item.hazennstuff.geckolib_dark_ritual_templar_chestplate": "Нагрудник Таплиера Тёмного Ритуала",
+  "item.hazennstuff.geckolib_dark_ritual_templar_leggings": "Поножи Таплиера Тёмного Ритуала",
+  "item.hazennstuff.geckolib_dark_ritual_templar_boots": "Ботинки Таплиера Тёмного Ритуала",
+
+  "item.hazennstuff.geckolib_fireblossom_crown": "Корона Боевого мага Огнецвета",
+  "item.hazennstuff.geckolib_fireblossom_helmet": "Шлем Боевого мага Огнецвета",
+  "item.hazennstuff.geckolib_fireblossom_chestplate": "Нагрудник Боевого мага Огнецвета",
+  "item.hazennstuff.geckolib_fireblossom_leggings": "Поножи Боевого мага Огнецвета",
+  "item.hazennstuff.geckolib_fireblossom_boots": "Ботинки Боевого мага Огнецвета",
+
+  "item.hazennstuff.geckolib_arbitrium_robes_helmet": "Рога Арбитрума",
+  "item.hazennstuff.geckolib_arbitrium_robes_chestplate": "Роба Арбитрума",
+  "item.hazennstuff.geckolib_arbitrium_robes_leggings": "Поножи Арбитрума",
+  "item.hazennstuff.geckolib_arbitrium_robes_boots": "Сандалии Арбитрума",
+
+  "item.hazennstuff.geckolib_ascended_arbitrium_robes_helmet": "Рога Арбитрума",
+  "item.hazennstuff.geckolib_ascended_arbitrium_robes_chestplate": "Роба Арбитрума",
+  "item.hazennstuff.geckolib_ascended_arbitrium_robes_leggings": "Поножи Арбитрума",
+  "item.hazennstuff.geckolib_ascended_arbitrium_robes_boots": "Сандалии Арбитрума",
+
+  "item.hazennstuff.creaking_helmet": "Скрипучая Маска",
+  "item.hazennstuff.creaking_chestplate": "Скрипучий нагрудник",
+  "item.hazennstuff.creaking_leggings": "Скрипучие поножи",
+  "item.hazennstuff.creaking_boots": "Скрипучие ботинки",
+
+  "item.hazennstuff.seraph_helmet": "Забрало Серафима",
+  "item.hazennstuff.seraph_chestplate": "Доспехи Серафима",
+  "item.hazennstuff.seraph_leggings": "Поножи Серафима",
+  "item.hazennstuff.seraph_boots": "Сандалии Серафима",
+
+  "item.hazennstuff.legionnaire_helmet": "Корона Легионера",
+  "item.hazennstuff.legionnaire_chestplate": "Нагрудник Легионера",
+  "item.hazennstuff.legionnaire_leggings": "Поножи Легионера",
+  "item.hazennstuff.legionnaire_boots": "Ботинки Легионера",
+
+  "item.hazennstuff.charged_scourge_helmet": "Маска Пустынного Бича",
+  "item.hazennstuff.charged_scourge_chestplate": "Чешуйчатая кольчуга Пустынного Бича",
+  "item.hazennstuff.charged_scourge_leggings": "Наколенники Пустынного Бича",
+  "item.hazennstuff.charged_scourge_boots": "Ступни Пустынного Бича",
+
+  "item.hazennstuff.soul_flame_helmet": "Маска Пламени Души",
+  "item.hazennstuff.soul_flame_chestplate": "Нагрудник Пламени Души",
+  "item.hazennstuff.soul_flame_leggings": "Поножи Пламени Души",
+  "item.hazennstuff.soul_flame_boots": "Сандалии Пламени Души",
+
+  "item.hazennstuff.supreme_witch_helmet": "Шляпа Верховной Ведьмы",
+  "item.hazennstuff.supreme_witch_chestplate": "Роба Верховной Ведьмы",
+  "item.hazennstuff.supreme_witch_leggings": "Штаны Верховной Ведьмы",
+  "item.hazennstuff.supreme_witch_boots": "Ботинки Верховной Ведьмы",
+
+  "item.hazennstuff.cryogenic_ruler_helmet": "Корона Криогенного Владыки",
+  "item.hazennstuff.cryogenic_ruler_chestplate": "Кираса Криогенного Владыки",
+  "item.hazennstuff.cryogenic_ruler_leggings": "Поножи Криогенного Владыки",
+  "item.hazennstuff.cryogenic_ruler_boots": "Сапоги Вьюги",
+
+  "item.hazennstuff.ender_dragon_helmet": "Рога Дракона Края",
+  "item.hazennstuff.ender_dragon_chestplate": "Нагрудник Дракона Края",
+  "item.hazennstuff.ender_dragon_leggings": "Поножи Дракона Края",
+  "item.hazennstuff.ender_dragon_boots": "Ботинки Дракона Края",
+
+  "item.hazennstuff.flesh_mass_helmet": "Шлем Мясной Массы",
+  "item.hazennstuff.flesh_mass_chestplate": "Нагрудник Мясной Массы",
+  "item.hazennstuff.flesh_mass_leggings": "Поножи Мясной Массы",
+  "item.hazennstuff.flesh_mass_boots": "Ботинки Мясной Массы",
+
+  "item.hazennstuff.dark_ritual_templar_helmet": "Волосы некой женщины",
+  "item.hazennstuff.dark_ritual_templar_chestplate": "Нагрудник Таплиера Тёмного Ритуала",
+  "item.hazennstuff.dark_ritual_templar_leggings": "Поножи Таплиера Тёмного Ритуала",
+  "item.hazennstuff.dark_ritual_templar_boots": "Ботинки Таплиера Тёмного Ритуала",
+
+  "item.hazennstuff.arbitrium_robes_helmet": "Рога Арбитрума",
+  "item.hazennstuff.arbitrium_robes_chestplate": "Роба Арбитрума",
+  "item.hazennstuff.arbitrium_robes_leggings": "Поножи Арбитрума",
+  "item.hazennstuff.arbitrium_robes_boots": "Сандалии Арбитрума",
+
+  "item.hazennstuff.ascended_arbitrium_robes_helmet": "Вознесённые Рога Арбитрума",
+  "item.hazennstuff.ascended_arbitrium_robes_chestplate": "Вознесённые Роба Арбитрума",
+  "item.hazennstuff.ascended_arbitrium_robes_leggings": "Вознесённые Поножи Арбитрума",
+  "item.hazennstuff.ascended_arbitrium_robes_boots": "Вознесённые Сандалии Арбитрума",
+
+  "item.hazennstuff.legacy_fireblossom_crown": "Корона Боевого мага Огнецвета",
+  "item.hazennstuff.fireblossom_crown.description": "Корона Огнецвета усиливает вашу склонность к магии. Этот комплект брони посвящен MtheNinja.",
+  "item.hazennstuff.legacy_fireblossom_helmet": "Шлем Боевого мага Огнецвета",
+  "item.hazennstuff.fireblossom_helmet.description": "Шлем Боевого мага повышает мастерство владения мечом. Этот комплект брони посвящен MtheNinja.",
+  "item.hazennstuff.legacy_fireblossom_chestplate": "Нагрудник Боевого мага Огнецвета",
+  "item.hazennstuff.legacy_fireblossom_leggings": "Поножи Боевого мага Огнецвета",
+  "item.hazennstuff.legacy_fireblossom_boots": "Ботинки Боевого мага Огнецвета",
+
+  "item.hazennstuff.fireblossom_gown_helmet": "Корона Огнецвета",
+  "item.hazennstuff.fireblossom_gown_chestplate": "Платье Огнецвета",
+  "item.hazennstuff.fireblossom_gown_leggings": "Юбка Огнецвета",
+  "item.hazennstuff.fireblossom_gown_boots": "Ботинки Огнецвета",
+
+  "item.hazennstuff.fireblossom_knight_helmet": "Шлем Рыцаря Огнецвета",
+  "item.hazennstuff.fireblossom_knight_chestplate": "Нагрудник Рыцаря Огнецвета",
+  "item.hazennstuff.fireblossom_knight_leggings": "Поножи Рыцаря Огнецвета",
+  "item.hazennstuff.fireblossom_knight_boots": "Ботинки Рыцаря Огнецвета",
+
+  "item.hazennstuff.fireblossom_battlemage_helmet": "Шлем Боевого мага Огнецвета",
+  "item.hazennstuff.fireblossom_battlemage_chestplate": "Нагрудник Боевого мага Огнецвета",
+  "item.hazennstuff.fireblossom_battlemage_leggings": "Поножи Боевого мага Огнецвета",
+  "item.hazennstuff.fireblossom_battlemage_boots": "Ботинки Боевого мага Огнецвета",
+
+  "item.hazennstuff.geckolib_fireblossom_gown_helmet": "Fireblossom Crown",
+  "item.hazennstuff.geckolib_fireblossom_gown_chestplate": "Fireblossom Gown",
+  "item.hazennstuff.geckolib_fireblossom_gown_leggings": "Fireblossom Skirt",
+  "item.hazennstuff.geckolib_fireblossom_gown_boots": "Fireblossom Boots",
+
+  "item.hazennstuff.geckolib_fireblossom_knight_helmet": "Шлем Рыцаря Огнецвета",
+  "item.hazennstuff.geckolib_fireblossom_knight_chestplate": "Нагрудник Рыцаря Огнецвета",
+  "item.hazennstuff.geckolib_fireblossom_knight_leggings": "Поножи Рыцаря Огнецвета",
+  "item.hazennstuff.geckolib_fireblossom_knight_boots": "Ботинки Рыцаря Огнецвета",
+
+  "item.hazennstuff.geckolib_fireblossom_battlemage_helmet": "Шлем Боевого мага Огнецвета",
+  "item.hazennstuff.geckolib_fireblossom_battlemage_chestplate": "Нагрудник Боевого мага Огнецвета",
+  "item.hazennstuff.geckolib_fireblossom_battlemage_leggings": "Поножи Боевого мага Огнецвета",
+  "item.hazennstuff.geckolib_fireblossom_battlemage_boots": "Ботинки Боевого мага Огнецвета",
+
+  "item.hazennstuff.frieren_helmet": "Волосы Фрирен",
+  "item.hazennstuff.frieren_chestplate": "Роба Фрирен",
+  "item.hazennstuff.frieren_leggings": "Поножи Фрирен",
+  "item.hazennstuff.frieren_boots": "Ботинки Фрирен",
+
+  "item.hazennstuff.project_sekai_helmet": "Волосы Мику",
+  "item.hazennstuff.project_sekai_chestplate": "Униформа Мику",
+  "item.hazennstuff.project_sekai_leggings": "Поножи Мику",
+  "item.hazennstuff.project_sekai_boots": "Ботинки Мику",
+
+  "item.hazennstuff.rotten_girl_helmet": "Волосы Мику",
+  "item.hazennstuff.rotten_girl_chestplate": "Униформа Мику",
+  "item.hazennstuff.rotten_girl_leggings": "Поножи Мику",
+  "item.hazennstuff.rotten_girl_boots": "Ботинки Мику",
+
+
+  "item.hazennstuff.synthesizer_v_helmet": "Волосы Тето",
+  "item.hazennstuff.synthesizer_v_chestplate": "Униформа Тето",
+  "item.hazennstuff.synthesizer_v_leggings": "Поножи Тето",
+  "item.hazennstuff.synthesizer_v_boots": "Ботинки Тето",
+
+
+  "item.hazennstuff.utau_helmet": "Волосы Тето",
+  "item.hazennstuff.utau_chestplate": "Униформа Тето",
+  "item.hazennstuff.utau_leggings": "Поножи Тето",
+  "item.hazennstuff.utau_boots": "Ботинки Тето",
+
+  "item.hazennstuff.atlas_helmet": "Шлем Атласа",
+  "item.hazennstuff.atlas_chestplate": "Нагрудник Атласа",
+  "item.hazennstuff.atlas_leggings": "Поножи Атласа",
+  "item.hazennstuff.atlas_boots": "Ботинки Атласа",
+
+  "item.hazennstuff.miner_helmet": "Шлем Шахтёра",
+  "item.hazennstuff.miner_chestplate": "Нагрудник Шахтёра",
+  "item.hazennstuff.miner_leggings": "Поножи Шахтёра",
+  "item.hazennstuff.miner_boots": "Ботинки Шахтёра",
+
+  "item.hazennstuff.spectral_spelunker_helmet": "Шлем Спектра Спелеолога",
+  "item.hazennstuff.spectral_spelunker_chestplate": "Нагрудник Спектра Спелеолога",
+  "item.hazennstuff.spectral_spelunker_leggings": "Поножи Спектра Спелеолога",
+  "item.hazennstuff.spectral_spelunker_boots": "Ботинки Спектра Спелеолога",
+
+  "item.hazennstuff.calamitas_helmet": "Волосы Каламитас",
+  "item.hazennstuff.calamitas_chestplate": "Роба Каламитас",
+  "item.hazennstuff.calamitas_leggings": "Поножи Каламитас",
+  "item.hazennstuff.calamitas_boots": "Ботинки Каламитас",
+
+  "item.hazennstuff.maverick_helmet": "Волосы Маверик",
+  "item.hazennstuff.maverick_chestplate": "Пончо Маверик",
+  "item.hazennstuff.maverick_leggings": "Легинсы Маверик",
+  "item.hazennstuff.maverick_boots": "Ботинки Маверик",
+
+  "item.hazennstuff.slc_cat_helmet": "Волосы Девочки Волшебницы",
+  "item.hazennstuff.slc_cat_chestplate": "Платье Девочки Волшебницы",
+  "item.hazennstuff.slc_cat_leggings": "Гольфы Девочки Волшебницы",
+  "item.hazennstuff.slc_cat_boots": "Ботинки Девочки Волшебницы",
+
+  "item.hazennstuff.blazeborne_helmet": "Шлем Огнерождённого",
+  "item.hazennstuff.blazeborne_chestplate": "Нагрудник Огнерождённого",
+  "item.hazennstuff.blazeborne_leggings": "Поножи Огнерождённого",
+  "item.hazennstuff.blazeborne_boots": "Ботинки Огнерождённого",
+
+  "item.hazennstuff.geckolib_blazeborne_helmet": "Шлем Огнерождённого",
+  "item.hazennstuff.geckolib_blazeborne_chestplate": "Нагрудник Огнерождённого",
+  "item.hazennstuff.geckolib_blazeborne_leggings": "Поножи Огнерождённого",
+  "item.hazennstuff.geckolib_blazeborne_boots": "Ботинки Огнерождённого",
+
+  "item.hazennstuff.hazel_helmet": "Шляпа Хэйзель",
+  "item.hazennstuff.hazel_chestplate": "Жакет Хэйзель",
+  "item.hazennstuff.how_did_you_find_the_hazel_chestplate": "Жакет Хэйзель",
+  "item.hazennstuff.hazel_leggings": "Штаны Хэйзель",
+  "item.hazennstuff.hazel_boots": "Ботинки Хэйзель",
+
+  "item.hazennstuff.mothic_witch_helmet": "Шляпа Мотыльковой ведьмы",
+  "item.hazennstuff.mothic_witch_chestplate": "Жакет Мотыльковой ведьмы",
+  "item.hazennstuff.how_did_you_find_the_mothic_witch_chestplate": "Жакет Мотыльковой ведьмы",
+  "item.hazennstuff.mothic_witch_leggings": "Штаны Мотыльковой ведьмы",
+  "item.hazennstuff.mothic_witch_boots": "Ботинки Мотыльковой ведьмы",
+
+  "item.hazennstuff.crystal_arachnid_helmet": "Шлем Ледяного Паука",
+  "item.hazennstuff.crystal_arachnid_chestplate": "Нагрудник Ледяного Паука",
+  "item.hazennstuff.crystal_arachnid_leggings": "Поножи Ледяного Паука",
+  "item.hazennstuff.crystal_arachnid_boots": "Ботинки Ледяного Паука",
+
+  "item.hazennstuff.herta_puppet_helmet": "Волосы Марионетки Герты",
+  "item.hazennstuff.herta_puppet_chestplate": "Платье Марионетки Герты",
+  "item.hazennstuff.herta_puppet_leggings": "Трусы Марионетки Герты",
+  "item.hazennstuff.herta_puppet_boots": "Ботинки Марионетки Герты",
+
+  "item.hazennstuff.thunder_prowler_helmet": "Маска Громового Мародёра",
+  "item.hazennstuff.thunder_prowler_chestplate": "Нагрудник Громового Мародёра",
+  "item.hazennstuff.thunder_prowler_leggings": "Поножи Громового Мародёра",
+  "item.hazennstuff.thunder_prowler_boots": "Ботинки Громового Мародёра",
+
+  "item.hazennstuff.chlorophyte_helmet": "Хлорофитовый шлем",
+  "item.hazennstuff.chlorophyte_helmet.description": "Отсылка к Террарии. Надень этот шлем, чтобы повысить точность стрельбы из лука.",
+  "item.hazennstuff.chlorophyte_headgear": "Хлорофитовый головной убор",
+  "item.hazennstuff.chlorophyte_headgear.description": "Отсылка к Террарии. Носите этот шлем, чтобы усилить вашу связь с магией.",
+  "item.hazennstuff.chlorophyte_mask": "Хлорофитовая Маска",
+  "item.hazennstuff.chlorophyte_mask.description": "Отсылка к Террарии. Носите эту маску, чтобы повысить мастерство владения мечом.",
+  "item.hazennstuff.chlorophyte_chestplate": "Хлорофитовый Нагрудник",
+  "item.hazennstuff.chlorophyte_leggings": "Хлорофитовые ПОножи",
+  "item.hazennstuff.chlorophyte_boots": "Хлорофитовые Ботинки",
+
+  "item.hazennstuff.the_wither_helmet": "Маска Иссушителя",
+  "item.hazennstuff.the_wither_chestplate": "Нагрудник Иссушителя",
+  "item.hazennstuff.the_wither_leggings": "Поножи Иссушителя",
+  "item.hazennstuff.the_wither_boots": "Ботинки Иссушителя",
+
+  "item.hazennstuff.geckolib_the_wither_helmet": "Маска Иссушителя",
+  "item.hazennstuff.geckolib_the_wither_chestplate": "Нагрудник Иссушителя",
+  "item.hazennstuff.geckolib_the_wither_leggings": "Поножи Иссушителя",
+  "item.hazennstuff.geckolib_the_wither_boots": "Ботинки Иссушителя",
+
+  "item.hazennstuff.geckolib_gabriel_ultrakill_helmet": "Маска Габриэль",
+  "item.hazennstuff.geckolib_gabriel_ultrakill_chestplate": "Нагрудник Габриэль",
+  "item.hazennstuff.geckolib_gabriel_ultrakill_leggings": "Поножи Габриэль",
+  "item.hazennstuff.geckolib_gabriel_ultrakill_boots": "Ботинки Габриэль",
+
+  "item.hazennstuff.gabriel_ultrakill_helmet": "Маска Габриэль",
+  "item.hazennstuff.gabriel_ultrakill_chestplate": "Нагрудник Габриэль",
+  "item.hazennstuff.gabriel_ultrakill_leggings": "Поножи Габриэль",
+  "item.hazennstuff.gabriel_ultrakill_boots": "Ботинки Габриэль",
+
+  "item.hazennstuff.alchemist_supreme_helmet": "Шляпа Верховного Алхимика",
+  "item.hazennstuff.alchemist_supreme_chestplate": "Роба Верховного Алхимика",
+  "item.hazennstuff.alchemist_supreme_leggings": "Поножи Верховного Алхимика",
+  "item.hazennstuff.alchemist_supreme_boots": "Ботинки Верховного Алхимика",
+
+  "item.hazennstuff.mycelium_guardian_helmet": "Шляпа Грибного Защитника",
+  "item.hazennstuff.mycelium_guardian_chestplate": "Нагрудник Грибного Защитника",
+  "item.hazennstuff.mycelium_guardian_leggings": "Поножи Грибного Защитника",
+  "item.hazennstuff.mycelium_guardian_boots": "Ботинки Грибного Защитника",
+
+  "item.hazennstuff.radiant_crystal_helmet": "Сфера из Сияющего Кристалла",
+  "item.hazennstuff.radiant_crystal_chestplate": "Нагрудник из Сияющего Кристалла",
+  "item.hazennstuff.radiant_crystal_leggings": "Поножи из Сияющего Кристалла",
+  "item.hazennstuff.radiant_crystal_boots": "Ботинки из Сияющего Кристалла",
+
+  "item.hazennstuff.geckolib_radiant_crystal_helmet": "Сфера из Сияющего Кристалла",
+  "item.hazennstuff.geckolib_radiant_crystal_chestplate": "Нагрудник из Сияющего Кристалла",
+  "item.hazennstuff.geckolib_radiant_crystal_leggings": "Поножи из Сияющего Кристалла",
+  "item.hazennstuff.geckolib_radiant_crystal_boots": "Ботинки из Сияющего Кристалла",
+
+  "item.hazennstuff.glassweaver_helmet": "Маска Стеклоткача",
+  "item.hazennstuff.glassweaver_chestplate": "Нагрудник Стеклоткача",
+  "item.hazennstuff.glassweaver_leggings": "Поножи Стеклоткача",
+  "item.hazennstuff.glassweaver_boots": "Ботинки Стеклоткача",
+
+  "item.hazennstuff.shadow_scale_helmet": "Шлем из Теневой чешуи",
+  "item.hazennstuff.shadow_scale_chestplate": "Нагрудник из Теневой чешуи",
+  "item.hazennstuff.shadow_scale_leggings": "Поножи из Теневой чешуи",
+  "item.hazennstuff.shadow_scale_boots": "Ботинки из Теневой чешуи",
+
+  "item.hazennstuff.masked_fool_helmet": "Маска Шута в маске",
+  "item.hazennstuff.masked_fool_chestplate": "Костюм Шута в маске",
+  "item.hazennstuff.masked_fool_leggings": "Поножи Шута в маске",
+  "item.hazennstuff.masked_fool_boots": "Ботинки Шута в маске",
+
+  "item.hazennstuff.shadow_jester_helmet": "Шляпа Теневого Шута",
+  "item.hazennstuff.shadow_jester_chestplate": "Нагрудник Теневого Шута",
+  "item.hazennstuff.shadow_jester_leggings": "Поножи Теневого Шута",
+  "item.hazennstuff.shadow_jester_boots": "Ботинки Теневого Шута",
+
+  "item.hazennstuff.cosmic_scholar_helmet": "Шляпа Ученика школы Космоса",
+  "item.hazennstuff.cosmic_scholar_chestplate": "Роба Ученика школы Космоса",
+  "item.hazennstuff.cosmic_scholar_leggings": "Поножи Ученика школы Космоса",
+  "item.hazennstuff.cosmic_scholar_boots": "Ботинки Ученика школы Космоса",
+
+  "item.hazennstuff.geckolib_cosmic_scholar_helmet": "Шляпа Ученика школы Космоса",
+  "item.hazennstuff.geckolib_cosmic_scholar_chestplate": "Роба Ученика школы Космоса",
+  "item.hazennstuff.geckolib_cosmic_scholar_leggings": "Поножи Ученика школы Космоса",
+  "item.hazennstuff.geckolib_cosmic_scholar_boots": "Ботинки Ученика школы Космоса",
+
+  "item.hazennstuff.astraconic_weaver_helmet": "Маска Астраконического Ткача",
+  "item.hazennstuff.astraconic_weaver_chestplate": "Нагрудник Астраконического Ткача",
+  "item.hazennstuff.astraconic_weaver_leggings": "Поножи Астраконического Ткача",
+  "item.hazennstuff.astraconic_weaver_boots": "Ботинки Астраконического Ткача",
+
+  "item.hazennstuff.geckolib_astraconic_weaver_helmet": "Маска Астраконического Ткача",
+  "item.hazennstuff.geckolib_astraconic_weaver_chestplate": "Нагрудник Астраконического Ткача",
+  "item.hazennstuff.geckolib_astraconic_weaver_leggings": "Поножи Астраконического Ткача",
+  "item.hazennstuff.geckolib_astraconic_weaver_boots": "Ботинки Астраконического Ткача",
+
+  "item.hazennstuff.nautilus_knight_helmet": "Забрало Рыцаря Наутилуса",
+  "item.hazennstuff.nautilus_knight_chestplate": "Костюм Рыцаря Наутилуса",
+  "item.hazennstuff.nautilus_knight_leggings": "Поножи Рыцаря Наутилуса",
+  "item.hazennstuff.nautilus_knight_boots": "Ботинки Рыцаря Наутилуса",
+
+  "item.hazennstuff.elder_guardian_helmet": "Шлем Древнего Стража",
+  "item.hazennstuff.elder_guardian_chestplate": "Нагрудник Древнего Стража",
+  "item.hazennstuff.elder_guardian_leggings": "Поножи Древнего Стража",
+  "item.hazennstuff.elder_guardian_boots": "Ботинки Древнего Стража",
+
+  "item.hazennstuff.infestation_helmet": "Маска Заражения",
+  "item.hazennstuff.infestation_chestplate": "Нагрудник Заражения",
+  "item.hazennstuff.infestation_leggings": "Поножи Заражения",
+  "item.hazennstuff.infestation_boots": "Ботинки Заражения",
+
+  "item.hazennstuff.geckolib_infestation_helmet": "Маска Заражения",
+  "item.hazennstuff.geckolib_infestation_chestplate": "Нагрудник Заражения",
+  "item.hazennstuff.geckolib_infestation_leggings": "Поножи Заражения",
+  "item.hazennstuff.geckolib_infestation_boots": "Ботинки Заражения",
+
+  "item.hazennstuff.pyrium_helmet": "Пириумовый Шлем",
+  "item.hazennstuff.pyrium_chestplate": "Пириумовый Нагрудник",
+  "item.hazennstuff.pyrium_leggings": "Пириумовые Поножи",
+  "item.hazennstuff.pyrium_boots": "Пириумовые Ботинки",
+
+  "item.hazennstuff.pyrium_battlemage_helmet": "Пириумовая Корона Боевого мага",
+  "item.hazennstuff.pyrium_battlemage_chestplate": "Пириумовый Нагрудник Боевого мага",
+  "item.hazennstuff.pyrium_battlemage_leggings": "Пириумовые Поножи Боевого мага",
+  "item.hazennstuff.pyrium_battlemage_boots": "Пириумовые Ботинки Боевого мага",
+
+  "item.hazennstuff.legionnaire_ruler_helmet": "Корона Правителя Легионеров",
+  "item.hazennstuff.legionnaire_ruler_chestplate": "Нагрудник Правителя Легионеров",
+  "item.hazennstuff.legionnaire_ruler_leggings": "Поножи Правителя Легионеров",
+  "item.hazennstuff.legionnaire_ruler_boots": "Ботинки Правителя Легионеров",
+
+  "item.hazennstuff.soul_legionnaire_ruler_helmet": "Шлем Души Правителя Легионера",
+  "item.hazennstuff.soul_legionnaire_ruler_chestplate": "Нагрудник Души Правителя Легионера",
+  "item.hazennstuff.soul_legionnaire_ruler_leggings": "Поножи Души Правителя Легионера",
+  "item.hazennstuff.soul_legionnaire_ruler_boots": "Ботинки Души Правителя Легионера",
+
+  "item.hazennstuff.legionnaire_commander_helmet": "Шлем Командира Легионеров",
+  "item.hazennstuff.legionnaire_commander_chestplate": "Нагрудник Командира Легионеров",
+  "item.hazennstuff.legionnaire_commander_leggings": "Поножи Командира Легионеров",
+  "item.hazennstuff.legionnaire_commander_boots": "Ботинки Командира Легионеров",
+
+  "item.hazennstuff.soul_legionnaire_commander_helmet": "Шлем Души Командира Легионеров",
+  "item.hazennstuff.soul_legionnaire_commander_chestplate": "Нагрудник Души Командира Легионеров",
+  "item.hazennstuff.soul_legionnaire_commander_leggings": "Поножи Души Командира Легионеров",
+  "item.hazennstuff.soul_legionnaire_commander_boots": "Ботинки Души Командира Легионеров",
+
+
+  "item.hazennstuff.tyros.description": "Облачитесь в одеяния первого Несущего Пламя...",
+  "item.hazennstuff.tyros_affinity.description": "+1 уровень всех заклинаний, относящихся к Тиросу",
+
+  "item.hazennstuff.garments_of_the_first_flamebearer_helmet.desc": "Нанесение урона огненными заклинаниями накладывает стак Сожжения на существо",
+  "item.hazennstuff.garments_of_the_first_flamebearer_helmet.immolate.desc": "При трёх стаках Сожжения, вызывает взрыв (%s урона), распространяет Сожжение",
+  "item.hazennstuff.garments_of_the_first_flamebearer_chestplate.desc": "Нанесение урона огненными заклинаниями накладывает стак Сожжения на существо",
+  "item.hazennstuff.garments_of_the_first_flamebearer_chestplate.immolate.desc": "При трёх стаках Сожжения, вызывает взрыв (%s урона), распространяет Сожжение",
+  "item.hazennstuff.garments_of_the_first_flamebearer_leggings.desc": "Нанесение урона огненными заклинаниями накладывает стак Сожжения на существо",
+  "item.hazennstuff.garments_of_the_first_flamebearer_leggings.immolate.desc": "При трёх стаках Сожжения, вызывает взрыв (%s урона), распространяет Сожжение",
+  "item.hazennstuff.garments_of_the_first_flamebearer_boots.desc": "Нанесение урона огненными заклинаниями накладывает стак Сожжения на существо",
+  "item.hazennstuff.garments_of_the_first_flamebearer_boots.immolate.desc": "При трёх стаках Сожжения, вызывает взрыв (%s урона), распространяет Сожжение",
+
+
+  "item.hazennstuff.garments_of_the_first_flamebearer_helmet": "Капюшон Тироса",
+  "item.hazennstuff.garments_of_the_first_flamebearer_chestplate": "Нагрудник Тироса",
+  "item.hazennstuff.garments_of_the_first_flamebearer_leggings": "Поножи Тироса",
+  "item.hazennstuff.garments_of_the_first_flamebearer_boots": "Ботинки Тироса",
+
+  "item.hazennstuff.garments_of_the_first_flamebearer_soul_helmet": "Капюшон Души Тироса",
+  "item.hazennstuff.garments_of_the_first_flamebearer_soul_chestplate": "Нагрудник Души Тироса",
+  "item.hazennstuff.garments_of_the_first_flamebearer_soul_leggings": "Поножи Души Тироса",
+  "item.hazennstuff.garments_of_the_first_flamebearer_soul_boots": "Ботинки Души Тироса",
+
+  "item.hazennstuff.neru_helmet": "Волосы Neru",
+  "item.hazennstuff.neru_chestplate": "Платье Neru",
+  "item.hazennstuff.neru_leggings": "Лосины Neru",
+  "item.hazennstuff.neru_boots": "Ботинки Neru",
+
+  "item.hazennstuff.giorno_giovanna_helmet": "Волосы Джорно Джованны",
+  "item.hazennstuff.giorno_giovanna_chestplate": "Жакет Джорно Джованны",
+  "item.hazennstuff.giorno_giovanna_leggings": "Лосины Джорно Джованны",
+  "item.hazennstuff.giorno_giovanna_boots": "Ботинки Джорно Джованны",
+
+  "item.hazennstuff.frostbite_knight_helmet": "Капюшон Морозного Рыцаря",
+  "item.hazennstuff.frostbite_knight_chestplate": "Нагрудник Морозного Рыцаря",
+  "item.hazennstuff.frostbite_knight_leggings": "Поножи Морозного Рыцаря",
+  "item.hazennstuff.frostbite_knight_boots": "Ботинки Морозного Рыцаря",
+
+  "item.hazennstuff.dreadsteel_knight_helmet": "Капюшон Рыцаря из стали ужаса",
+  "item.hazennstuff.dreadsteel_knight_chestplate": "Нагрудник Рыцаря из стали ужаса",
+  "item.hazennstuff.dreadsteel_knight_leggings": "Поножи Рыцаря из стали ужаса",
+  "item.hazennstuff.dreadsteel_knight_boots": "Ботинки Рыцаря из стали ужаса",
+
+  "item.hazennstuff.bounty_hunter_helmet": "Капюшон Охотника за головами",
+  "item.hazennstuff.bounty_hunter_chestplate": "Нагрудник Охотника за головами",
+  "item.hazennstuff.bounty_hunter_leggings": "Поножи Охотника за головами",
+  "item.hazennstuff.bounty_hunter_boots": "Ботинки Охотника за головами",
+
+  "item.hazennstuff.frostbite_hunter_helmet": "Волосы Морозного Охотника",
+  "item.hazennstuff.frostbite_hunter_chestplate": "Накидка Морозного Охотника",
+  "item.hazennstuff.frostbite_hunter_leggings": "Поножи Морозного Охотника",
+  "item.hazennstuff.frostbite_hunter_boots": "Ботинки Морозного Охотника",
+
+  "item.hazennstuff.permafrost_prince_helmet": "Маска Принца Вечной Мерзлоты",
+  "item.hazennstuff.permafrost_prince_chestplate": "Нагрудник Принца Вечной Мерзлоты",
+  "item.hazennstuff.permafrost_prince_leggings": "Поножи Принца Вечной Мерзлоты",
+  "item.hazennstuff.permafrost_prince_boots": "Ботинки Принца Вечной Мерзлоты",
+
+  "item.hazennstuff.magehunter_helmet": "Шляпа охотника на магов",
+  "item.hazennstuff.magehunter_chestplate": "Нагрудник охотника на магов",
+  "item.hazennstuff.magehunter_leggings": "Поножи охотника на магов",
+  "item.hazennstuff.magehunter_boots": "Ботинки охотника на магов",
+
+  "item.hazennstuff.mithril_battlemage_helmet": "Мифриловая шляпа боевого мага",
+  "item.hazennstuff.mithril_battlemage_chestplate": "Мифриловый нагрудник боевого мага",
+  "item.hazennstuff.mithril_battlemage_leggings": "Мифриловые поножи боевого мага",
+  "item.hazennstuff.mithril_battlemage_boots": "Мифриловые ботинки боевого мага",
+
+  "item.hazennstuff.abberant_predator_helmet": "Абберантная маска Хищника",
+  "item.hazennstuff.abberant_predator_chestplate": "Абберантный нагрудник Хищника",
+  "item.hazennstuff.abberant_predator_leggings": "Абберантные поножи Хищника",
+  "item.hazennstuff.abberant_predator_boots": "Абберантные ботинки Хищника",
+
+  "item.hazennstuff.iron431_helmet": "Капюшон Iron431",
+  "item.hazennstuff.iron431_chestplate": "Нагрудник Iron431",
+  "item.hazennstuff.iron431_leggings": "Поножи Iron431",
+  "item.hazennstuff.iron431_boots": "Ботинки Iron431",
+
+  "item.hazennstuff.sacred_robes_helmet": "Капюшон Священных Одежд",
+  "item.hazennstuff.sacred_robes_chestplate": "Нагрудник Священных Одежд",
+  "item.hazennstuff.sacred_robes_leggings": "Поножи Священных Одежд",
+  "item.hazennstuff.sacred_robes_boots": "Ботинки Священных Одежд",
+
+  "item.hazennstuff.ascended_iron431_helmet": "Вознесённый капюшон Iron431",
+  "item.hazennstuff.ascended_iron431_chestplate": "Вознесённый нагрудник Iron431",
+  "item.hazennstuff.ascended_iron431_leggings": "Вознесённые поножи Iron431",
+  "item.hazennstuff.ascended_iron431_boots": "Вознесённые туфли Iron431 Boots",
+
+  "item.hazennstuff.ascended_sacred_robes_helmet": "Капюшон Вознесённых Священных Одежд",
+  "item.hazennstuff.ascended_sacred_robes_chestplate": "Нагрудник Вознесённых Священных Одежд",
+  "item.hazennstuff.ascended_sacred_robes_leggings": "Поножи Вознесённых Священных Одежд",
+  "item.hazennstuff.ascended_sacred_robes_boots": "Ботинки Вознесённых Священных Одежд",
+
+  "item.hazennstuff.lemon_god_helmet": "Корона Бога Лемонов",
+  "item.hazennstuff.lemon_god_chestplate": "Роба Бога Лемонов",
+  "item.hazennstuff.lemon_god_leggings": "Поножи  Бога Лемонов",
+  "item.hazennstuff.lemon_god_boots": "Ботинки Бога Лемонов",
+  
+  "item.hazennstuff.ascended_lemon_god_helmet": "Корона Вознёсшегося Бога Лемонов",
+  "item.hazennstuff.ascended_lemon_god_chestplate": "Роба Вознёсшегося Бога Лемонов",
+  "item.hazennstuff.ascended_lemon_god_leggings": "Поножи Вознёсшегося Бога Лемонов",
+  "item.hazennstuff.ascended_lemon_god_boots": "Ботинки Вознёсшегося Бога Лемонов",
+
+  "item.hazennstuff.geckolib_lemon_god_helmet": "Корона Бога Лемонов",
+  "item.hazennstuff.geckolib_lemon_god_chestplate": "Роба Бога Лемонов",
+  "item.hazennstuff.geckolib_lemon_god_leggings": "Поножи  Бога Лемонов",
+  "item.hazennstuff.geckolib_lemon_god_boots": "Ботинки Бога Лемонов",
+  
+  "item.hazennstuff.geckolib_ascended_lemon_god_helmet": "Корона Вознёсшегося Бога Лемонов",
+  "item.hazennstuff.geckolib_ascended_lemon_god_chestplate": "Роба Вознёсшегося Бога Лемонов",
+  "item.hazennstuff.geckolib_ascended_lemon_god_leggings": "Поножи Вознёсшегося Бога Лемонов",
+  "item.hazennstuff.geckolib_ascended_lemon_god_boots": "Ботинки Вознёсшегося Бога Лемонов",
+
+  "item.hazennstuff.shadowwalker_enderman_masked": "Маска Тенеходца",
+  "item.hazennstuff.shadowwalker_enderman_hood": "Капюшон Тенеходца",
+  "item.hazennstuff.shadowwalker_enderman_blindfold": "Глазная повязка Тенеходца",
+  "item.hazennstuff.shadowwalker_enderman_chestplate": "Нагрудник Тенеходца",
+  "item.hazennstuff.shadowwalker_enderman_leggings": "Поножи Тенеходца",
+  "item.hazennstuff.shadowwalker_enderman_boots": "Ботинки Тенеходца",
+
+  "item.hazennstuff.pyromancer_brute_helmet": "Шлем Пироманта-громилы",
+  "item.hazennstuff.pyromancer_brute_chestplate": "Нагрудник Пироманта-громилы",
+
+  "item.hazennstuff.bishop_of_deceit_helmet": "Шляпа Епископа",
+  "item.hazennstuff.bishop_of_deceit_chestplate": "Роба Епископа",
+
+  "item.hazennstuff.necromancer_helmet": "Капюшон Некроманта",
+  "item.hazennstuff.necromancer_chestplate": "Плащ Некроманта",
+  "item.hazennstuff.necromancer_leggings": "Поножи Некроманта",
+
+  "item.hazennstuff.nameless_one_helmet": "Капюшон Безымянного",
+  "item.hazennstuff.nameless_one_chestplate": "Плащ Безымянного",
+  "item.hazennstuff.nameless_one_leggings": "Поножи Безымянного",
+
+
+  "curios.modifiers.crystal": "При вставке: ",
+  "curios.modifiers.wing": "КОгда носятся эти крылья: ",
+
+
+
+  "curios.identifier.crystal": "Кристалл",
+  "curios.identifier.wing": "Крылья",
+
+
+
+  "entity.hazennstuff.aptos": "Аптос: Легат Несущих Пламя",
+  "entity.hazennstuff.aegis": "Эгида: Префект Несущих Пламя",
+  "entity.hazennstuff.pyromus": "Пиромус: Трибун Несущих Пламя",
+
+  "entity.hazennstuff.electromancer": "Электромант",
+  "entity.hazennstuff.bishop_of_deceit": "Епископ Обмана",
+  "entity.hazennstuff.servant_of_ender": "Слуга Эндера",
+  "entity.hazennstuff.the_recluse": "Отшельник",
+  "entity.hazennstuff.dryad": "Дриада",
+  "entity.hazennstuff.piglin_pyromancer": "Пиглин Пиромант",
+  "entity.hazennstuff.necromancer": "Некромант",
+  "entity.hazennstuff.nameless_one": "Безымянный",
+  "entity.hazennstuff.void_wanderer": "Странник Пустоты",
+
+
+
+
+
+  "entity.hazennstuff.brimstone_hellblast": "Серное Адское Пламя",
+  "entity.hazennstuff.scorching_blade": "Жгучий Клинок",
+  "entity.hazennstuff.fiery_dagger_magic_projectile": "Огненный Кинжал",
+
+  "entity.hazennstuff.ice_arrow": "Ледяная стрела",
+  "entity.hazennstuff.ice_chunk_a": "Кусок Льда",
+  "entity.hazennstuff.ice_chunk_b": "Кусок Льда",
+  "entity.hazennstuff.ice_chunk_c": "Кусок Льда",
+
+  "entity.hazennstuff.energy_burst": "Энергетический всплеск",
+  "entity.hazennstuff.lightning_strike": "Удар Молнии",
+  "entity.hazennstuff.ningu_demonbane_petalblade": "Нингу: Лепестки истребления демонов",
+  "entity.hazennstuff.ningu_demonbane_petalblade_shuriken": "Нингу: Лепестки истребления демонов",
+  "entity.hazennstuff.coruscation_discharge": "Coruscation Discharge",
+
+  "entity.hazennstuff.thorn_chakram": "Шипастый Чакрам",
+  "entity.hazennstuff.spider_lily": "Лиловый Паук",
+
+  "entity.hazennstuff.endraconic_meteor": "Метеор Дракона Края",
+  "entity.hazennstuff.endraconic_breath": "Дыхание Дракона Края",
+
+  "entity.hazennstuff.flesh_chunk": "Ломоть Плоти",
+  "entity.hazennstuff.flesh_mound": "Горка Плоти",
+  "entity.hazennstuff.flesh_piece": "Кусок Плоти",
+
+  "entity.hazennstuff.ichor_stream": "Струя Ихора",
+
+  "entity.hazennstuff.spectral_axe": "Призрачный топор",
+
+  "entity.hazennstuff.syringe": "Шприц",
+  "entity.hazennstuff.shooting_star": "Падающая звезда",
+  "entity.hazennstuff.terraprisma_projectile": "Террапризма",
+  "entity.hazennstuff.terraprisma": "Террапризма",
+
+  "entity.hazennstuff.nights_edge_after_slash": "Разрез Грани Ночи",
+  "entity.hazennstuff.shadow_reaver": "Теневой Похититель",
+  "entity.hazennstuff.shadow_dagger": "Теневой Кинжал",
+  "entity.hazennstuff.spade": "Карта Арканы (Пики)",
+  "entity.hazennstuff.diamond": "Карта Арканы (Буби)",
+  "entity.hazennstuff.club": "Карта Арканы (Трефы)",
+  "entity.hazennstuff.heart": "Карта Арканы (Черви)",
+
+  "entity.hazennstuff.soul_seeker": "Искатель Душ",
+
+  "entity.hazennstuff.cosmic_bolt": "Космический болт",
+  "entity.hazennstuff.evercomet": "Эверкомет",
+
+  "entity.hazennstuff.hydrobullet": "Водяная пуля",
+  "entity.hazennstuff.water_bolt": "Водяной болт",
+  "entity.hazennstuff.razorblade_typhoon": "Бритволезвенный Тайфун",
+  "entity.hazennstuff.trident_barrage": "Град трезубцев",
+  "entity.hazennstuff.horn_shell": "Роговая Раковина",
+
+
+  "spell.hazennstuff.brimstone_hellblast": "Серное Адское Пламя",
+  "spell.hazennstuff.cinderous_step": "Пепельный шаг",
+  "spell.hazennstuff.scorching_slash": "Жгучий Разрез",
+  "spell.hazennstuff.fiery_dagger": "Огненный Кинжал",
+  "spell.hazennstuff.reign_of_tyros": "Господство Тироса",
+
+  "spell.hazennstuff.ice_arrow": "Ледяная стрела",
+  "spell.hazennstuff.hailstorm": "Ливень",
+
+  "spell.hazennstuff.energy_burst": "Энергетический всплеск",
+  "spell.hazennstuff.ionic_slash": "Ионический разрез",
+  "spell.hazennstuff.dazzling_obliteration": "Ослепительное Уничтожение",
+
+  "spell.hazennstuff.thorn_chakram": "Шипастый Чакрам",
+  "spell.hazennstuff.counterspell_spider_lily": "Контрзаклинание Лилового Паука",
+  "spell.hazennstuff.shard_sword": "Осколок Меча",
+  "spell.hazennstuff.death_sentence": "Смертный Приговор",
+
+  "spell.hazennstuff.endraconic_meteor": "Метеор Дракона КРая",
+
+  "spell.hazennstuff.violent_regurgitation": "Грубая отрыжка",
+  "spell.hazennstuff.bone_bolt": "Костяной снаряд",
+
+  "spell.hazennstuff.golden_shower": "Золотой дождь",
+
+  "spell.hazennstuff.spectral_axe": "Призрачный топор",
+  "spell.hazennstuff.parry": "Парирование",
+
+  "spell.hazennstuff.syringe_barrage": "Шквал шприцов",
+  "spell.hazennstuff.call_forth_terraprisma": "Призыв Террапризмы",
+  "spell.hazennstuff.terraprismic_barrage": "Шквал террапризм",
+  "spell.hazennstuff.prismatic_shift": "Призматический сдвиг",
+
+  "spell.hazennstuff.shooting_star": "Падающая звезда",
+  "spell.hazennstuff.cosmic_bolt": "Космический болт",
+  "spell.hazennstuff.evercomet_barrage": "Шквал Эверкомет",
+  "spell.hazennstuff.moonkissed": "Поцелованный луной",
+  "spell.hazennstuff.supernova": "Сверхновая",
+
+  "spell.hazennstuff.nights_edge_strike": "Удар Грани Ночи",
+  "spell.hazennstuff.umbrashift_barrage": "Шквал Умбрашифта",
+  "spell.hazennstuff.shadow_reaver": "Теневой Похититель",
+  "spell.hazennstuff.arcane_cards": "Карты Арканы",
+
+  "spell.hazennstuff.hydrobullet": "Водяная пуля",
+  "spell.hazennstuff.water_bolt": "Водяной болт",
+  "spell.hazennstuff.trident_jetstream": "Струя трезубцев",
+  "spell.hazennstuff.horn_shell": "Роговая Раковина",
+  "spell.hazennstuff.razorblade_typhoon": "Бритволезвенный Тайфун",
+
+  "spell.hazennstuff.soul_seekers": "Искатели душ",
+
+
+
+  "spell.hazennstuff.brimstone_hellblast.guide": "Отсылка к моду Calamity ''Фирменное заклинание Серной ведьмы. Обрушьте на своих врагов череп, объятый серным пламенем, и испепелите их силой огня и крови.''",
+  "spell.hazennstuff.cinderous_step.guide": "Вступите на путь, ведущий к вашей цели. Души множества Несущих Пламя окутывают ваше тело огнем, и вы становитесь объяты пламенем. Ваши руки обжигают все, к чему вы прикасаетесь, а пламя, которое вы выпускаете, горячее звезд.",
+  "spell.hazennstuff.scorching_slash.guide": "Вечный огонь пылает ярко. Вооружитесь объятым пламенем клинком и превратите своих врагов в пепел. Это пламя ярче 10 звезд, оно разрывает нити маны и арканы.",
+  "spell.hazennstuff.fiery_dagger.guide": "Заклинание, затерянное во времени... призывайте огненные кинжалы и обрушьте на своих противников адский шквал... пламя становится жарче, если использовать его с определенным снаряжением...",
+  "spell.hazennstuff.reign_of_tyros.guide": "Призовите легион, которым когда-то командовал Тирос, древний Несущий Пламя, стремившийся обрести бессмертие. Это заклинание становится сильнее, чем больше у вас артефактов, которые когда-то были на легионерах...",
+
+  "spell.hazennstuff.ice_arrow.guide": "Направьте стрелу на врага и пронзите его стрелой из вечной мерзлоты.",
+  "spell.hazennstuff.hailstorm.guide": "Смотрите, как ваши враги гибнут под градом ледяных глыб, падающих с неба.",
+
+  "spell.hazennstuff.energy_burst.guide": "Отсылка к Calamity Fables ''Выстрелите очередью из электрических шаров, повергнув врагов в шок.''",
+  "spell.hazennstuff.ionic_slash.guide": "Высвободите электроразрез который сокрушит твоих врагов. Такой удар обладает достаточной силой и электричеством, чтобы поджечь некоторые артефакты... Это заклинание хорошо сочетается с неким дремлющим оружием...",
+  "spell.hazennstuff.dazzling_obliteration.guide": "Отсылка к Honkai Star-Rail. Секретная техника ниндзюцу: Ослепительное уничтожение!",
+
+  "spell.hazennstuff.thorn_chakram.guide": "Отсылка к Террарии ''Бросьте шипастый чакрам во врагов и наблюдайте, как он рикошетит от стен и ваших противников.''",
+  "spell.hazennstuff.counterspell_spider_lily.guide": "Верните заклинания противника обратно в землю.",
+  "spell.hazennstuff.shard_sword.guide": "Отсылка к Honkai Star-Rail. Пусть твой клинок пронзит твоих врагов...",
+  "spell.hazennstuff.death_sentence.guide": "Отсылка к Honkai Star-Rail ''Этот рай может быть для меня недосягаем... Насладись им вместо меня''",
+
+  "spell.hazennstuff.violent_regurgitation.guide": "Вы срыгиваете кусок плоти собственного тела и выплевываете его, чтобы причинить боль своим врагам... Вы испытываете боль и голод, когда метаете кусок плоти, но, похоже, вас привлекает груда плоти, которая лежит после удара о землю...",
+  "spell.hazennstuff.bone_bolt.guide": "У меня есть косточка, возьми с собой. Метание костяного снаряда подарит твоему врагу чувство Бо-Бо.",
+
+  "spell.hazennstuff.endraconic_meteor.guide": "Выстрелите 3 эндер-метеоритами, которые когда-то выпускали Древние Драконы Края, и обрушьте хаос на тех, кто встанет у вас на пути, испепеляя их дыханием и пламенем Края...",
+
+  "spell.hazennstuff.golden_shower.guide": "Отсылка к Террарии ''Распыляет поток ихора. Снижает защиту цели.''",
+
+  "spell.hazennstuff.spectral_axe.guide": "Бросьте призрачный топор, наделенный тайной магией, и сразите своих врагов.",
+  "spell.hazennstuff.parry.guide": "Отсылка к ULTRAKILL. ''Парируй, ты, мерзкий казуал. Парирует снаряд, используя ману, текущую по вашей левой руке.'' ",
+
+  "spell.hazennstuff.syringe_barrage.guide": "Отсылка к Calamity Fables ''Если попасть всеми тремя выстрелами, цель будет заражена. После смерти зараженные враги превращаются в грибы, дающие много маны, и заражают ближайших монстров.''",
+  "spell.hazennstuff.call_forth_terraprisma.guide": "Отсылка к Террарии. Призовите четыре Террапризмы, которые будут атаковать и защищать вас. Эти свирепые мечи были необработанной версией Призываемых мечей, созданных самой чистой сущностью в Святилище...",
+  "spell.hazennstuff.terraprismic_barrage.guide": "Отсылка к Террарии. Прикажите шквалу Террапризм направиться туда, куда вы укажете, и прорвитесь сквозь ряды врагов.",
+  "spell.hazennstuff.prismatic_shift.guide": "Отсылка к Террарии ''Заклинание телепортации с коротким откатом, которым овладели призматические элементали. К сожалению, из-за того, что ваш сосуд не настроен, каждый телепорт приводит вас в состояние хаоса. Вам нужно дождаться, пока ваше тело стабилизируется, иначе сосуд начнёт разрушаться...''",
+
+  "spell.hazennstuff.nights_edge_strike.guide": "Отсылка к Террарии ''Поразите врагов своих ударом  Грани Ночи.''",
+  "spell.hazennstuff.umbrashift_barrage.guide": "Телепортируйтесь и выпускайте огненные кинжалы в своих жертв",
+  "spell.hazennstuff.shadow_reaver.guide": "Теневой Похититель стремится завладеть своей жертвой и лишить её способности творить заклинания...",
+  "spell.hazennstuff.arcane_cards.guide": "Выпускает в противников набор карт.",
+
+  "spell.hazennstuff.shooting_star.guide": "Отсылка к Террарии. Fire 2 stars down on your opponent.",
+  "spell.hazennstuff.cosmic_bolt.guide": "Выпускайте космический снаряд, поражающий всё больше врагов по мере повышения уровня.",
+  "spell.hazennstuff.evercomet_barrage.guide": "Выпустите шквал комет, заряженных космической и ледяной магической энергией.",
+  "spell.hazennstuff.moonkissed.guide": "Призови благословение луны.",
+  "spell.hazennstuff.supernova.guide": "Ваш последний бой... вы превратитесь в умирающую звезду и будете поглощены черной дырой своего духа...",
+
+  "spell.hazennstuff.hydrobullet.guide": "Выстреливает водной пулей, наносящей урон по площади.",
+  "spell.hazennstuff.water_bolt.guide": "Отсылка к Террарии. Выпустить отскакивающий водняной болт.",
+  "spell.hazennstuff.razorblade_typhoon.guide": "Отсылка к Террарии. Тайфун, рвущий, сметающий ваших врагов.",
+  "spell.hazennstuff.horn_shell.guide": "Выстрелить пронзающеё роговой раковиной.",
+  "spell.hazennstuff.trident_jetstream.guide": "Выпустить шквал трезубцев.",
+
+  "spell.hazennstuff.soul_seekers.guide": "Жнецы пришли за душами ваших врагов. Воссоздайте до трёх голов Искателей душ, чтобы нейтрализовать магию противника.",
+
+
+
+
+  "effect.hazennstuff.tyros_soul_state": "Состояние Души",
+
+
+  "effect.hazennstuff.tyrants_grace": "Милость Тирана",
+  "effect.hazennstuff.fireblossom_ruler": "Правитель Огнецвета",
+  "effect.hazennstuff.fireblossom_warrior": "Воин Огнецвета",
+  "effect.hazennstuff.mage_set_bonus": "Бонус комплекта мага",
+  "effect.hazennstuff.swordmaster_set_bonus": "Бонус комплекта мастера меча",
+  "effect.hazennstuff.archer_set_bonus": "Бонус комплекта лучника",
+  "effect.hazennstuff.summoner_set_bonus": "Бонус комплекта призывателя",
+  "effect.hazennstuff.flame_kissed": "Поцелованный Пламенем",
+  "effect.hazennstuff.moonkissed": "Поцелованный луной",
+  "effect.hazennstuff.dryads_blessing": "Благословление Дриады",
+  "effect.hazennstuff.infested": "Заражён",
+  "effect.hazennstuff.spores": "Споры",
+  "effect.hazennstuff.ichor": "Ихор",
+  "effect.hazennstuff.ionic_awakening": "Ионическое пробуждение",
+  "effect.hazennstuff.electrocuted": "Электризованность",
+  "effect.hazennstuff.mana_sickness": "Недуг маны",
+  "effect.hazennstuff.hexed": "Сглаз",
+  "effect.hazennstuff.chaos_state": "Хаотичность",
+  "effect.hazennstuff.gluttonous_hunger": "Ненасытный голод",
+  "effect.hazennstuff.harmonized": "Гармонизированный",
+
+  "effect.hazennstuff.tyros_soul_state.description": "Усиливает вашу способность с помощью эха Тироса...",
+
+
+  "effect.hazennstuff.tyrants_grace.description": "Получение усиления Несущего Пламя Тироса, увеличивает вашу скорость атаки и урон на 1, а также скорость передвижения при сотворении заклинаний на 20% и силу огненных заклинаний на 12%.",
+  "effect.hazennstuff.fireblossom_ruler.description": "Властвуйте над землями: ваша скорость передвижения увеличивается на 15%, а сопротивление заклинаниям — на 10%.",
+  "effect.hazennstuff.fireblossom_warrior.description": "Прорывайтесь сквозь ряды врагов, так как повышены ваши защита и прочность брони на 2 единицы и пробивание защиты на 15%.",
+  "effect.hazennstuff.mage_set_bonus.description": "Надев полный комплект магических доспехов, вы увеличиваете скорость передвижения заклинателя на 15% и сопротивление заклинаниям на 10%.",
+  "effect.hazennstuff.swordmaster_set_bonus.description": "Надев полный комплект доспехов мастера меча, вы увеличиваете скорость атаки на 15% и защиту от урона на 10%.",
+  "effect.hazennstuff.archer_set_bonus.description": "Надев полный комплект доспехов лучника, вы увеличиваете скорость передвижения на 15%, а скорость и силу натяжения тетивы — на 10%.",
+  "effect.hazennstuff.summoner_set_bonus.description": "Надев полный комплект доспехов призывателя, вы увеличиваете урон призывов на 15% и поглощение маны на 10%.",
+  "effect.hazennstuff.flame_kissed.description": "Ваше тело пламенно поцеловано Носителем Пламени. Ваша сила и урон от огненных заклинаний увеличиваются..",
+  "effect.hazennstuff.moonkissed.description": "Луна смотрит на тебя сверху вниз, и твоя космическая связь крепнет с каждым приливом.",
+  "effect.hazennstuff.dryads_blessing.description": "Благословлены Дриадой, ваша защита возрастает по мере излечения и получения сверхисцеления.",
+  "effect.hazennstuff.infested.description": "Споры растут внутри вашего тела...",
+  "effect.hazennstuff.spores.description": "Вы чахнете, пока споры в вашем теле истощают ваше здоровье.",
+  "effect.hazennstuff.electrocuted.description": "Ваша жизнь высасывает из вас здоровье.",
+  "effect.hazennstuff.ichor.description": "''Фуу...'' Снижает вашу защиту и сопротивление заклинаниям.",
+  "effect.hazennstuff.ionic_awakening.description": "Сбрасывает время восстановления всех ваших заклинаний.",
+  "effect.hazennstuff.mana_sickness.description": "Вы чувствуете потерю связи со своими магией и душой....",
+  "effect.hazennstuff.hexed.description": "С каждым произнесённым заклинанием вы иссушаетесь...",
+  "effect.hazennstuff.chaos_state.description": "Ваше тело находится в хаотичном состоянии. Подождите, пока оно стабилизируется, прежде чем телепортироваться снова...",
+  "effect.hazennstuff.gluttonous_hunger.description": "Ты жаждешь плоти...",
+
+
+  "creativetab.hazennstuff.hazennstuff_materials": "Материалы Hazen 'n Stuff",
+  "creativetab.hazennstuff.hazennstuff_blocks": "Блоки Hazen 'n Stuff",
+  "creativetab.hazennstuff.hazennstuff_utility": "Полезности Hazen 'n Stuff",
+  "creativetab.hazennstuff.hazennstuff_equipment": "Снаряжение Hazen 'n Stuff",
+  "creativetab.hazennstuff.hazennstuff_mobs": "Существа Hazen 'n Stuff",
+
+
+  "school.hazennstuff.radiance": "Сияние",
+  "school.hazennstuff.shadow": "Тень",
+  "school.hazennstuff.cosmic": "Космос",
+
+  "attribute.hazennstuff.radiance_spell_power": "Сила заклинаний Сияния",
+  "attribute.hazennstuff.radiance_magic_resist": "Сопротивление магии Сияния",
+
+  "attribute.hazennstuff.shadow_spell_power": "Сила заклинаний Тени",
+  "attribute.hazennstuff.shadow_magic_resist": "СОпротивление магии Тени",
+
+  "attribute.hazennstuff.cosmic_spell_power": "Сила заклинаний Космоса",
+  "attribute.hazennstuff.cosmic_magic_resist": "Сопротивление магии Космоса",
+
+  "attribute.hazennstuff.health_loss": "%d Потеря здоровья",
+  "attribute.hazennstuff.hunger_loss": "%d Потеря голода",
+
+  "material.hazennstuff.chlorophyte": "Хлорофит",
+  "material.hazennstuff.demonite": "Демонит",
+  "material.hazennstuff.dreadsteel": "Сталь ужаса",
+  "material.hazennstuff.hallowed": "Hallowed",
+  "material.hazennstuff.rose_gold": "Розовое золото",
+  "material.hazennstuff.solar_core": "Солнечное Ядро",
+  "material.hazennstuff.steel": "Сталь",
+  "material.hazennstuff.zenalite": "Зеналит",
+  "material.hazennstuff.volt_core": "Электрическое Ядро",
+  "material.hazennstuff.permafrost_shard": "Осколок Вечной мерзлоты",
+  "material.hazennstuff.rune_archery": "Руна Лучника",
+  "material.hazennstuff.rune_health": "Руна Здоровья",
+  "material.hazennstuff.rune_melee": "Руна Ближнего боя",
+  "material.hazennstuff.rune_eldritch": "Руна Потусторонья",
+  "material.hazennstuff.rune_radiance": "Руна Сияния",
+  "material.hazennstuff.rune_shadow": "Руна Тени",
+  "material.hazennstuff.rune_cosmic": "Руна Космоса",
+  "material.hazennstuff.rune_hydro": "Руна Воды",
+
+  "death.attack.shadow_magic": "%1$s было поглощено тьмой",
+  "death.attack.cosmic_magic": "%1$s обратилось космической пылью...",
+  "death.attack.corrupt_magic": "%1$s разлетелся на осколки",
+
+  "death.attack.brimstone_hellblast": "%1$s убит адским пламенем взрыва преисподней",
+  "death.attack.scorching_slash": "%1$s разрублен надвое от обжигающего удара",
+  "death.attack.fiery_dagger": "%1$s испепелен кинжалами Несущего Пламя...",
+  "death.attack.reign_of_tyros": "%1$s дрогнул перед мощью легиона...",
+
+  "death.attack.ice_arrow": "%1$s пронзён ледяной стрелой",
+  "death.attack.hailstorm": "%1$s затерялся среди падающих глыб льда",
+
+  "death.attack.energy_burst": "%1$s шокирующе умер",
+  "death.attack.ionic_slash": "%1$s сражен ионным разрезом",
+  "death.attack.dazzling_obliteration": "%1$s уничтожен Секретной Техникой Ниндзюцу: Ослепительное Уничтожение",
+
+  "death.attack.thorn_chakram": "%1$s разорван в клочья шипастым чакрамом",
+  "death.attack.counterspell_spider_lily": "%1$s встретили свой конец от паучьей лилии",
+  "death.attack.shard_sword": "%1$s достиг рая, который был для тебя недосягаем...",
+  "death.attack.death_sentence": "%1$s ",
+
+  "death.attack.endraconic_meteor": "%1$s был испепелён пламенем Края",
+
+  "death.attack.violent_regurgitation": "%1$s был поглощён фрикаделькой",
+  "death.attack.bone_bolt": "%1$s был плох до мозга костей",
+
+  "death.attack.golden_shower": "%1$s был... ох-",
+
+  "death.attack.spectral_axe": "%1$s пронзён призрачным топором",
+
+  "death.attack.syringe_barrage": "%1$s поддался спорам светящегося гриба...",
+  "death.attack.call_forth_terraprisma": "%1$s изящно убит Террапризмой",
+  "death.attack.terraprismic_barrage": "%1$s пронзён шквалом Террапризм",
+
+  "death.attack.shooting_star": "%1$s поражён с небес падающей звездой",
+  "death.attack.cosmic_bolt": "%1$s получил комбо от космических болтов",
+  "death.attack.evercomet_barrage": "%1$s застыл среди града комет",
+  "death.attack.supernova": "%1$s уменьшен до ничего...",
+
+  "death.attack.nights_edge_strike": "%1$s был сражен смертельным ударом Грани Ночи",
+  "death.attack.umbrashift_barrage": "%1$s не выдержал натиска Мира",
+  "death.attack.shadow_reaver": "Душа %1$s поглощена Теневым Похитителем",
+  "death.attack.arcane_cards": "%1$s не повезло с картами. Упс-упс.",
+
+  "death.attack.hydrobullet": "%1$s замочен водяной пулей",
+  "death.attack.water_bolt": "%1$s замочен водяным болтом",
+  "death.attack.trident_jetstream": "%1$s был пронзен градом трезубцев",
+  "death.attack.horn_shell": "%1$s был пробит роговой раковиной",
+  "death.attack.razorblade_typhoon": "%1$s был разорван в клочья бритволезвенным тайфуном",
+
+  "death.attack.soul_seekers": "%1$s был захвачен искателями душ..."
+}

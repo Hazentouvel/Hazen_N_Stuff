@@ -4,6 +4,7 @@ import io.redspace.ironsspellbooks.api.events.SpellPreCastEvent;
 import io.redspace.ironsspellbooks.effect.ISyncedMobEffect;
 import io.redspace.ironsspellbooks.effect.MagicMobEffect;
 import io.redspace.ironsspellbooks.registries.MobEffectRegistry;
+import net.hazen.hazennstuff.HazenNStuff;
 import net.hazen.hazennstuff.Registries.HnSEffects;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.player.LocalPlayer;
@@ -15,6 +16,7 @@ import net.minecraft.util.RandomSource;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffectCategory;
 import net.minecraft.world.effect.MobEffectInstance;
+import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.client.event.InputEvent;
@@ -49,31 +51,34 @@ public class CursedEffect extends MagicMobEffect implements ISyncedMobEffect {
         }
     }
 
-    @SubscribeEvent
-    public static void onPlayerInput(InputEvent.InteractionKeyMappingTriggered event) {
-        LocalPlayer player = Minecraft.getInstance().player;
+    @EventBusSubscriber(modid = HazenNStuff.MOD_ID, value = Dist.CLIENT)
+    public static class ClientEvents {
+        @SubscribeEvent
+        public static void onPlayerInput(InputEvent.InteractionKeyMappingTriggered event) {
+            LocalPlayer player = Minecraft.getInstance().player;
 
-        if (player == null || !player.hasEffect(HnSEffects.CURSED)) {
-            return;
-        }
+            if (player == null || !player.hasEffect(HnSEffects.CURSED)) {
+                return;
+            }
 
-        if (!event.isAttack() && !event.isUseItem()) {
-            return;
-        }
+            if (!event.isAttack() && !event.isUseItem()) {
+                return;
+            }
 
-        MobEffectInstance effect = player.getEffect(HnSEffects.CURSED);
+            MobEffectInstance effect = player.getEffect(HnSEffects.CURSED);
 
-        if (effect == null) {
-            return;
-        }
+            if (effect == null) {
+                return;
+            }
 
-        double chance = CursedEffect.LEVEL + effect.getAmplifier() * 0.05;
+            double chance = CursedEffect.LEVEL + effect.getAmplifier() * 0.05;
 
-        chance = Math.min(chance, 1.0);
+            chance = Math.min(chance, 1.0);
 
-        if (player.getRandom().nextDouble() <= chance) {
-            event.setSwingHand(false);
-            event.setCanceled(true);
+            if (player.getRandom().nextDouble() <= chance) {
+                event.setSwingHand(false);
+                event.setCanceled(true);
+            }
         }
     }
 

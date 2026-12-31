@@ -10,7 +10,6 @@ import net.hazen.hazennstuff.HnSUtilities.Armor.ImbuableGeckolibHnSArmorItem;
 import net.hazen.hazennstuff.HnSUtilities.Armor.HnSArmorMaterials;
 import net.hazen.hazennstuff.Registries.HnSEffects;
 import net.minecraft.ChatFormatting;
-import net.minecraft.client.Minecraft;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.entity.Entity;
@@ -27,6 +26,7 @@ import net.neoforged.api.distmarker.OnlyIn;
 import org.jetbrains.annotations.NotNull;
 import software.bernie.geckolib.animatable.instance.AnimatableInstanceCache;
 import software.bernie.geckolib.animation.*;
+import software.bernie.geckolib.constant.DataTickets;
 import software.bernie.geckolib.renderer.GeoArmorRenderer;
 import software.bernie.geckolib.util.GeckoLibUtil;
 
@@ -107,19 +107,21 @@ public class GeckolibGabrielArmorItem extends ImbuableGeckolibHnSArmorItem imple
 
     // Animated armor based on conditions
     // Thank you Noah for showing me how to do this all those months back <3
-    @OnlyIn(Dist.CLIENT)
-    private PlayState wings(AnimationState animationState)
+    private PlayState wings(AnimationState<?> animationState)
     {
-        Player player = Minecraft.getInstance().player;
+        Entity entity = animationState.getData(DataTickets.ENTITY);
+        if (!(entity instanceof Player player)) {
+            return PlayState.CONTINUE;
+        }
 
         // Flight
-        if (player != null && (player.getAbilities().flying || player.isFallFlying() && !player.onGround()))
+        if (player.getAbilities().flying || player.isFallFlying() && !player.onGround())
         {
             //System.out.println("Flight");
             animationState.getController().setAnimation(RawAnimation.begin().then("flying", Animation.LoopType.LOOP));
         }
         // Idle
-        else if (player != null && !(player.getAbilities().flying || player.isFallFlying() && player.onGround()))
+        else if (!(player.getAbilities().flying || player.isFallFlying() && player.onGround()))
         {
             //System.out.println("Idle");
             animationState.getController().setAnimation(RawAnimation.begin().then("idle", Animation.LoopType.LOOP));

@@ -1,15 +1,17 @@
 package net.hazen.hazennstuff.Item.Weapons.Generic.Spectrum;
 
 import io.redspace.ironsspellbooks.api.item.weapons.ExtendedSwordItem;
+import net.hazen.hazennstuff.Client.HnSClientHelper;
 import net.hazen.hazennstuff.HnSUtilities.Item.HnSExtendedWeaponsTiers;
 import net.hazen.hazentouvelib.Rarities.HLRarities;
-import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.BlockEntityWithoutLevelRenderer;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.MutableComponent;
 import net.minecraft.network.chat.TextColor;
+import net.minecraft.util.Mth;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
+import net.neoforged.fml.loading.FMLEnvironment;
 import software.bernie.geckolib.animatable.GeoItem;
 import software.bernie.geckolib.animatable.client.GeoRenderProvider;
 import software.bernie.geckolib.animatable.instance.AnimatableInstanceCache;
@@ -36,22 +38,25 @@ public class SpectrumItem extends ExtendedSwordItem implements GeoItem {
 
     @Override
     public Component getName(ItemStack stack) {
-        String baseName = super.getName(stack).getString();
+        Component superName = super.getName(stack);
+        if (!FMLEnvironment.dist.isClient()) {
+            return superName;
+        }
 
-        MutableComponent rainbowName = Component.literal("");
-
-        Minecraft mc = Minecraft.getInstance();
-        long ticks = (mc.level != null) ? mc.level.getGameTime() : 0;
+        String baseName = superName.getString();
+        MutableComponent rainbowName = Component.empty();
+        long ticks = HnSClientHelper.getClientGameTime();
 
         for (int i = 0; i < baseName.length(); i++) {
-            float hue = ((i * 40) + (ticks * 2.25f)) % 360 / 360f;
+            float hue = (((i * 40) + (ticks * 2.25f)) % 360f + 360f) % 360f / 360f;
+            if (hue >= 1f) {
+                hue = 0f;
+            }
 
-            int rgb = java.awt.Color.HSBtoRGB(hue, 1f, 1f);
-            String hex = String.format("#%06X", (0xFFFFFF & rgb));
+            int rgb = Mth.hsvToRgb(hue, 1f, 1f);
+            TextColor color = TextColor.fromRgb(rgb);
 
-            TextColor color = TextColor.parseColor(hex).getOrThrow();
-
-            rainbowName = rainbowName.append(
+            rainbowName.append(
                     Component.literal(String.valueOf(baseName.charAt(i)))
                             .withStyle(style -> style.withColor(color))
             );

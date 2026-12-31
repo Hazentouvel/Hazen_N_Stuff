@@ -58,6 +58,7 @@ import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.config.ModConfig;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
 import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
+import net.neoforged.fml.loading.FMLEnvironment;
 import net.neoforged.neoforge.capabilities.Capabilities;
 import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
 import net.neoforged.neoforge.client.event.RegisterMenuScreensEvent;
@@ -99,7 +100,9 @@ public class HazenNStuff
         HnSRecipes.register(modEventBus);
 
         HnSSpellRegistries.register(modEventBus);
-        HnSScrollModelEvents.register(modEventBus);
+        if (FMLEnvironment.dist.isClient()) {
+            HnSScrollModelEvents.register(modEventBus);
+        }
 
         modEventBus.addListener(this::commonSetup);
         modEventBus.addListener(this::registerCapabilities);

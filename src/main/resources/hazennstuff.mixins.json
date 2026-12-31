@@ -5,7 +5,8 @@
   "plugin": "net.hazen.hazennstuff.Mixins.HnSMixinPlugin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-
+  ],
+  "client": [
     "ScrollModel.ScrollModelMixin"
   ],
   "injectors": {

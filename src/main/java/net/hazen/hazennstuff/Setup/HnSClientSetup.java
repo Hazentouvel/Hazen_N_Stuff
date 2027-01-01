@@ -75,13 +75,14 @@ import net.hazen.hazennstuff.Particle.SlashParticles.Spells.IonicSlash.IonicSlas
 import net.hazen.hazennstuff.Particle.SlashParticles.Spells.NatureSlash.NatureSlash;
 import net.hazen.hazennstuff.Particle.SlashParticles.Spells.NightsEdgeStrike.NightsEdgeStrike;
 import net.minecraft.client.renderer.entity.NoopRenderer;
+import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.client.event.EntityRenderersEvent;
 import net.neoforged.neoforge.client.event.RegisterClientTooltipComponentFactoriesEvent;
 import net.neoforged.neoforge.client.event.RegisterParticleProvidersEvent;
 
-@EventBusSubscriber(modid = HazenNStuff.MOD_ID)
+@EventBusSubscriber(modid = HazenNStuff.MOD_ID, value = Dist.CLIENT)
 public class HnSClientSetup {
 
     @SubscribeEvent

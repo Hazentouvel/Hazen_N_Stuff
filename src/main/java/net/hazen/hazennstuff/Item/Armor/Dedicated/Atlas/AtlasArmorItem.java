@@ -7,7 +7,6 @@ import io.redspace.ironsspellbooks.item.armor.IDisableJacket;
 import io.redspace.ironsspellbooks.item.armor.ImbuableChestplateArmorItem;
 import io.redspace.ironsspellbooks.registries.ArmorMaterialRegistry;
 import net.minecraft.ChatFormatting;
-import net.minecraft.client.gui.screens.Screen;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.TooltipFlag;
@@ -34,7 +33,7 @@ public class AtlasArmorItem extends ImbuableChestplateArmorItem implements IDisa
         lines.add(Component.translatable("item.hazennstuff.atlas.description")
                 .withStyle(ChatFormatting.WHITE, ChatFormatting.ITALIC));
 
-        if(Screen.hasShiftDown()) {
+        if (flag.hasShiftDown()) {
             lines.add(Component.translatable("tooltip.hazennstuff.atlas_lore"));
         } else {
             lines.add(Component.translatable("tooltip.hazennstuff.shift"));

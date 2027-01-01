@@ -3,6 +3,7 @@ package net.hazen.hazennstuff.Item.Block.Starforge;
 import com.google.common.collect.Lists;
 import it.unimi.dsi.fastutil.objects.Object2IntMap;
 import it.unimi.dsi.fastutil.objects.ObjectIterator;
+import net.hazen.hazennstuff.Client.HnSClientHelper;
 import net.hazen.hazennstuff.HazenNStuff;
 import net.hazen.hazennstuff.Item.Block.GeckolibBlockEntity;
 import net.hazen.hazennstuff.Item.Block.HnSBlockEntities;
@@ -45,6 +46,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.Vec3;
+import net.neoforged.fml.loading.FMLEnvironment;
 import net.neoforged.neoforge.items.ItemStackHandler;
 import software.bernie.geckolib.animatable.GeoBlockEntity;
 import software.bernie.geckolib.animatable.instance.AnimatableInstanceCache;
@@ -340,17 +342,25 @@ public class StarForgeBlockEntity extends GeckolibBlockEntity implements GeoBloc
         if (be.crafting) {
             if (firstTick) {
                 be.craftingTicks = ACTIVATE_TICKS;
-                StarForgeSoundInstance.playLoop(be);
+                if (FMLEnvironment.dist.isClient()) {
+                    HnSClientHelper.playStarForgeLoop(be);
+                }
                 be.loopTimer = LOOP_TICKS;
             } else {
                 be.craftingTicks++;
                 if (be.craftingTicks == 1) {
-                    StarForgeSoundInstance.playActivate(be);
+                    if (FMLEnvironment.dist.isClient()) {
+                        HnSClientHelper.playStarForgeActivate(be);
+                    }
                 } else if (be.craftingTicks == ACTIVATE_TICKS) {
-                    StarForgeSoundInstance.playLoop(be);
+                    if (FMLEnvironment.dist.isClient()) {
+                        HnSClientHelper.playStarForgeLoop(be);
+                    }
                     be.loopTimer = LOOP_TICKS;
                 } else if (be.craftingTicks > ACTIVATE_TICKS && --be.loopTimer <= 0) {
-                    StarForgeSoundInstance.playLoop(be);
+                    if (FMLEnvironment.dist.isClient()) {
+                        HnSClientHelper.playStarForgeLoop(be);
+                    }
                     be.loopTimer = LOOP_TICKS;
                 }
             }

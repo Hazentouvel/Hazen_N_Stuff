@@ -9,6 +9,7 @@ import net.minecraft.world.entity.EquipmentSlotGroup;
 import net.minecraft.world.entity.ai.attributes.AttributeModifier;
 import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.EnchantmentEffectComponents;
+import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.client.event.GatherSkippedAttributeTooltipsEvent;
@@ -27,10 +28,13 @@ public class EnchantedSpellBookModifiers {
             addEnchantmentAttributes(event, entry.getKey(), entry.getIntValue());
         }
     }
-    @SubscribeEvent
-    public static void hideVanillaAttributes(GatherSkippedAttributeTooltipsEvent event) {
-        if (!event.getStack().is(HLTags.ENCHANTED_SPELLBOOK)) return;
-        event.skipGroup(EquipmentSlotGroup.ANY);
+    @EventBusSubscriber(modid = HazenNStuff.MOD_ID, value = Dist.CLIENT)
+    public static class ClientEvents {
+        @SubscribeEvent
+        public static void hideVanillaAttributes(GatherSkippedAttributeTooltipsEvent event) {
+            if (!event.getStack().is(HLTags.ENCHANTED_SPELLBOOK)) return;
+            event.skipGroup(EquipmentSlotGroup.ANY);
+        }
     }
 
     private static void addEnchantmentAttributes(

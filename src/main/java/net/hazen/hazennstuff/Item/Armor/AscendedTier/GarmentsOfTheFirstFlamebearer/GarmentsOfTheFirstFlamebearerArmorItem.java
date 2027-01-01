@@ -11,6 +11,7 @@ import io.redspace.ironsspellbooks.registries.SoundRegistry;
 import io.redspace.ironsspellbooks.spells.fire.RaiseHellSpell;
 import io.redspace.ironsspellbooks.util.MinecraftInstanceHelper;
 import io.redspace.ironsspellbooks.util.ParticleHelper;
+import net.hazen.hazennstuff.Client.HnSClientHelper;
 import net.hazen.hazennstuff.Compat.ArsNoveauCompat;
 import net.hazen.hazennstuff.Compat.CelestisynthCompat;
 import net.hazen.hazennstuff.Compat.GoetyCompat;
@@ -23,7 +24,6 @@ import net.hazen.hazennstuff.Registries.HnSParticleHelper;
 import net.hazen.hazennstuff.Spells.AbstractSpells.TyrosSpells;
 import net.hazen.hazentouvelib.Items.Armor.HLMessageArmorKey;
 import net.hazen.hazentouvelib.Items.Armor.HLKeybindArmor;
-import net.hazen.hazentouvelib.Registries.HLKeybinds;
 import net.minecraft.ChatFormatting;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.Style;
@@ -45,6 +45,7 @@ import net.neoforged.api.distmarker.Dist;
 import net.neoforged.api.distmarker.OnlyIn;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.fml.loading.FMLEnvironment;
 import net.neoforged.neoforge.network.PacketDistributor;
 import software.bernie.geckolib.renderer.GeoArmorRenderer;
 
@@ -104,8 +105,8 @@ public class GarmentsOfTheFirstFlamebearerArmorItem extends ImbuableGeckolibHnSA
         }
 
         if (entity instanceof Player player) {
-            if (level.isClientSide) {
-                if (this.type == Type.BOOTS && player.getItemBySlot(EquipmentSlot.FEET) == stack && HLKeybinds.ABILITY_1.consumeClick()) {
+            if (level.isClientSide && FMLEnvironment.dist.isClient()) {
+                if (this.type == Type.BOOTS && player.getItemBySlot(EquipmentSlot.FEET) == stack && HnSClientHelper.consumeAbility1Click()) {
                     PacketDistributor.sendToServer(new HLMessageArmorKey(EquipmentSlot.FEET.ordinal(), player.getId(), 5), new CustomPacketPayload[0]);
                     this.onKeyPacket(player, stack, 5);
                 }
